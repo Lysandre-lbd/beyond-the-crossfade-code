@@ -1,0 +1,5 @@
+{
+ "excerpts": {
+  "my_song": {"start_s": 60.0, "end_s": 100.0, "boundaries": [[70.0, "chorus"], [90.0, "verse"]], "first_section": "pre-chorus"}
+ }
+}

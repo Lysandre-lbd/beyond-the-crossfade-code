@@ -1,0 +1,53 @@
+{
+ "method": "Step 1, the ceiling: how well can any measure follow the grades, given that the grades do not fully agree with themselves?\n\n  - the first listener's self-agreement: first grade against second grade of the same file, over all clips and within a pair\n    (grades centred on the pair mean, pairs with at least 3 clips);\n  - the two listeners of the pilot blind test: first-listener mean against second-listener mean on its 12 clips.\nCeiling of a measure = sqrt(2r / (1 + r)): the reliability of the mean of two grades (Spearman-Brown), square-rooted.\n\n    python ceiling.py --clips <graded clips CSV> --out ../results/13_metrics/ceiling.json",
+ "author_self_agreement": {
+  "all": {
+   "rho": 0.72,
+   "p": 9.2e-16,
+   "n": 91
+  },
+  "pearson": 0.727,
+  "within_pair": {
+   "rho": 0.658,
+   "p": 1e-11,
+   "n": 84
+  },
+  "gaps": {
+   "zero": 53,
+   "one": 22,
+   "two_or_more": 16
+  },
+  "mean_first": 2.54,
+  "mean_second": 2.12
+ },
+ "two_listeners_blind": {
+  "spearman": {
+   "rho": 0.427,
+   "p": 0.17,
+   "n": 12
+  },
+  "per_system": {
+   "S": {
+    "author": 3.67,
+    "second_listener": 4.0
+   },
+   "P": {
+    "author": 3.17,
+    "second_listener": 3.33
+   },
+   "X": {
+    "author": 1.0,
+    "second_listener": 2.67
+   },
+   "G": {
+    "author": 2.33,
+    "second_listener": 1.33
+   }
+  }
+ },
+ "ceiling_of_a_measure": {
+  "all": 0.915,
+  "within_pair": 0.891,
+  "blind": 0.774
+ }
+}

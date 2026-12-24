@@ -1,0 +1,122 @@
+{
+ "song05-song08_X": {
+  "paire": "song05-song08",
+  "systeme": "X",
+  "J_entree": 31.303699493408203,
+  "J_arrivee": 25.720796585083008,
+  "J_dedans_min": 28.498565673828125,
+  "J_dedans_moy": 38.85325446495643,
+  "timbre_max": 0.10063159465789795,
+  "saut_max_db": 4.008606433868408
+ },
+ "song05-song08_S": {
+  "paire": "song05-song08",
+  "systeme": "S",
+  "J_entree": 37.675682067871094,
+  "J_arrivee": 38.770381927490234,
+  "J_dedans_min": 20.742876052856445,
+  "J_dedans_moy": 34.30409328754131,
+  "timbre_max": 0.1461833119392395,
+  "saut_max_db": 12.2299165725708
+ },
+ "song03-song02_X": {
+  "paire": "song03-song02",
+  "systeme": "X",
+  "J_entree": 33.13853454589844,
+  "J_arrivee": 42.96646499633789,
+  "J_dedans_min": 32.83683776855469,
+  "J_dedans_moy": 38.29036029179891,
+  "timbre_max": 0.21414542198181152,
+  "saut_max_db": 11.945534706115723
+ },
+ "song03-song02_S": {
+  "paire": "song03-song02",
+  "systeme": "S",
+  "J_entree": 36.386898040771484,
+  "J_arrivee": 35.79985046386719,
+  "J_dedans_min": 33.98703384399414,
+  "J_dedans_moy": 41.45553970336914,
+  "timbre_max": 0.051232874393463135,
+  "saut_max_db": 14.807809829711914
+ },
+ "song17-song20_X": {
+  "paire": "song17-song20",
+  "systeme": "X",
+  "J_entree": 37.154510498046875,
+  "J_arrivee": 43.24237060546875,
+  "J_dedans_min": 33.29300308227539,
+  "J_dedans_moy": 40.839567260742186,
+  "timbre_max": 0.21212643384933472,
+  "saut_max_db": 3.8608503341674805
+ },
+ "song17-song20_S": {
+  "paire": "song17-song20",
+  "systeme": "S",
+  "J_entree": 39.21741485595703,
+  "J_arrivee": 39.49833297729492,
+  "J_dedans_min": 33.163658142089844,
+  "J_dedans_moy": 41.06787628173828,
+  "timbre_max": 0.4450211524963379,
+  "saut_max_db": 6.9109578132629395
+ },
+ "song05-song08_G": {
+  "paire": "song05-song08",
+  "systeme": "G",
+  "J_entree": 32.244529724121094,
+  "J_arrivee": 35.19062042236328,
+  "J_dedans_min": 26.0670223236084,
+  "J_dedans_moy": 36.27199011582594,
+  "timbre_max": 0.13611114025115967,
+  "saut_max_db": 4.650251865386963
+ },
+ "song05-song08_P": {
+  "paire": "song05-song08",
+  "systeme": "P",
+  "J_entree": 33.607994079589844,
+  "J_arrivee": 16.718769073486328,
+  "J_dedans_min": 28.161590576171875,
+  "J_dedans_moy": 38.76585270808293,
+  "timbre_max": 0.05843234062194824,
+  "saut_max_db": 4.7956342697143555
+ },
+ "song03-song02_G": {
+  "paire": "song03-song02",
+  "systeme": "G",
+  "J_entree": 34.90519332885742,
+  "J_arrivee": 35.429813385009766,
+  "J_dedans_min": 25.86532211303711,
+  "J_dedans_moy": 38.292325496673584,
+  "timbre_max": 0.15677660703659058,
+  "saut_max_db": 18.99634552001953
+ },
+ "song03-song02_P": {
+  "paire": "song03-song02",
+  "systeme": "P",
+  "J_entree": 30.66636848449707,
+  "J_arrivee": 37.48860549926758,
+  "J_dedans_min": 26.835752487182617,
+  "J_dedans_moy": 36.18527007102966,
+  "timbre_max": 0.6361534595489502,
+  "saut_max_db": 19.27897071838379
+ },
+ "song17-song20_G": {
+  "paire": "song17-song20",
+  "systeme": "G",
+  "J_entree": 32.171382904052734,
+  "J_arrivee": 42.176998138427734,
+  "J_dedans_min": 30.99552345275879,
+  "J_dedans_moy": 41.67729042053222,
+  "timbre_max": 0.19822239875793457,
+  "saut_max_db": 5.986730575561523
+ },
+ "song17-song20_P": {
+  "paire": "song17-song20",
+  "systeme": "P",
+  "J_entree": 38.32454299926758,
+  "J_arrivee": 35.11796951293945,
+  "J_dedans_min": 26.419952392578125,
+  "J_dedans_moy": 38.39774871826172,
+  "timbre_max": 0.19371700286865234,
+  "saut_max_db": 5.000999927520752
+ }
+}

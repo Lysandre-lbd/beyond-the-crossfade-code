@@ -1,0 +1,5 @@
+training_steps,training_phases,renders_passing_gates,renders_generated,exits,seeds_per_exit,similarity_between_seeds_low,similarity_between_seeds_high,similarity_between_seeds_middle,similarity_median_of_all_seed_pairs,seed_pairs,listeners_mean_grade,listeners,graded_clip
+0,none (pretrained model in the full system),5,18,3,6,0.82,0.89,0.85,0.85,45,,,
+2000,"phase 1 stopped at 2,000",17,18,3,6,0.87,0.92,0.90,0.91,45,,,
+4000,"phase 1 (whole passages), no training on gaps",18,18,3,6,0.92,0.92,0.92,0.92,45,3.15,13,"ours, final version (page 3)"
+8000,"three phases (4,000 + 2,000 + 2,000)",14,18,3,6,0.97,0.98,0.97,0.98,45,3.85,13,"ours, version of 2 December (page 3, the 28th clip)"

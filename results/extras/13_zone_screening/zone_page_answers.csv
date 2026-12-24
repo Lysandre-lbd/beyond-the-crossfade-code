@@ -1,0 +1,16 @@
+grouped_by,group,clips,wrong_or_broken,mean_quality,cited_false_notes,cited_not_in_rhythm,cited_damaged_sound,cited_empty_or_hole,cited_invented_voice
+announced_class,good,10,1,4.0,1,1,0,0,0
+announced_class,between,10,4,3.6,1,2,1,0,1
+announced_class,bad,10,4,2.6,1,1,3,0,3
+cell,good,10,1,4.0,1,1,0,0,0
+cell,between_pass,5,2,3.8,1,1,1,0,0
+cell,between_refused,5,2,3.4,0,1,0,0,1
+cell,bad,10,4,2.6,1,1,3,0,3
+system,F1,9,0,4.0,0,0,0,0,0
+system,P,7,0,4.0,0,0,0,0,0
+system,F6,7,3,3.29,1,3,1,0,0
+system,G,7,6,2.14,2,1,3,0,4
+voice_gate_of_the_chain,refused,5,5,1.2,1,1,3,0,4
+voice_gate_of_the_chain,not_refused,25,4,3.84,2,3,1,0,0
+dip_gate_of_the_chain,refused,9,2,3.44,1,2,1,0,0
+dip_gate_of_the_chain,not_refused,21,7,3.38,2,2,3,0,4

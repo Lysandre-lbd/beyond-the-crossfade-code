@@ -1,0 +1,441 @@
+set,measure,key,window,direction,n_good,n_bad,auc_all,auc_within_pair,within_pair_comparisons,pairs,bad_discarded_at_90,threshold_at_90,enough_clips,discards,expected_for_this_defect
+defect_false_notes,8a The precedence judge,J_arrival,arrival,1,115,28,0.4913,0.5144,243,9,0.2143,28.239,True,False,False
+defect_false_notes,8a The precedence judge,J_entry,entry,1,115,28,0.7124,0.6502,243,9,0.25,26.9074,True,False,False
+defect_false_notes,8a The precedence judge,J_inside_mean,Z,1,85,27,0.5381,0.5357,224,8,0.037,33.0573,True,False,False
+defect_false_notes,8a The precedence judge,J_inside_min,Z,1,85,27,0.6414,0.4955,224,8,0.0741,18.0938,True,False,False
+defect_false_notes,8a The precedence judge,J_mean_E,E,1,115,28,0.5217,0.535,243,9,0.1429,36.1839,True,False,False
+defect_false_notes,8a The precedence judge,J_mean_W8,W8,1,115,28,0.427,0.3457,243,9,0.0,32.7681,True,False,False
+defect_false_notes,8a The precedence judge,J_min_E,E,1,115,28,0.6087,0.465,243,9,0.1786,14.0573,True,False,False
+defect_false_notes,8a The precedence judge,J_min_W8,W8,1,115,28,0.5547,0.4321,243,9,0.1786,21.4192,True,False,False
+defect_false_notes,2 Audiobox CE (enjoyment),ab_CE_E,E,1,115,28,0.5258,0.5309,243,9,0.2143,7.2686,True,False,False
+defect_false_notes,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,115,28,0.5584,0.5226,243,9,0.1071,7.1212,True,False,False
+defect_false_notes,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,115,28,0.6177,0.5885,243,9,0.1429,7.2403,True,False,False
+defect_false_notes,2 Audiobox CU (usefulness),ab_CU_E,E,1,115,28,0.5568,0.5432,243,9,0.3571,7.579,True,False,False
+defect_false_notes,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,115,28,0.5401,0.5021,243,9,0.25,7.5926,True,False,False
+defect_false_notes,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,115,28,0.5894,0.6173,243,9,0.2143,7.6657,True,False,False
+defect_false_notes,2 Audiobox PC (complexity),ab_PC_E,E,1,115,28,0.7258,0.4691,243,9,0.3929,6.2594,True,False,False
+defect_false_notes,2 Audiobox PC (complexity),ab_PC_W8,W8,1,115,28,0.5832,0.4815,243,9,0.1429,6.2329,True,False,False
+defect_false_notes,2 Audiobox PC (complexity),ab_PC_Z,Z,1,115,28,0.6823,0.4444,243,9,0.3929,5.7854,True,False,False
+defect_false_notes,2 Audiobox PQ (production quality),ab_PQ_E,E,1,115,28,0.4957,0.5597,243,9,0.25,7.675,True,False,False
+defect_false_notes,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,115,28,0.4472,0.5021,243,9,0.1786,7.6713,True,False,False
+defect_false_notes,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,115,28,0.5708,0.6091,243,9,0.2143,7.6654,True,False,False
+defect_false_notes,"1c CLAP, zone against A",clap_AZ,Z,1,115,28,0.755,0.6502,243,9,0.1071,0.4718,True,False,False
+defect_false_notes,"1c CLAP, zone against B",clap_ZB,Z,1,115,28,0.6214,0.5267,243,9,0.2143,0.3644,True,False,False
+defect_false_notes,"1a CLAP, distance to the reference",clap_dist_E,E,-1,115,28,0.4348,0.4362,243,9,0.1071,0.6397,True,False,False
+defect_false_notes,"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,115,28,0.518,0.5967,243,9,0.1429,0.8322,True,False,False
+defect_false_notes,"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,115,28,0.5481,0.5761,243,9,0.25,0.7051,True,False,False
+defect_false_notes,"5b COCOLA, end against after",cocola_after_W8,W8,1,115,28,0.4478,0.3786,243,9,0.1429,63.9815,True,False,False
+defect_false_notes,"5b COCOLA, end against after",cocola_after_Z,Z,1,115,28,0.6025,0.4938,243,9,0.1786,58.8129,True,False,False
+defect_false_notes,"5a COCOLA, before against start",cocola_before_W8,W8,1,115,28,0.6571,0.5144,243,9,0.3214,60.2364,True,False,False
+defect_false_notes,"5a COCOLA, before against start",cocola_before_Z,Z,1,115,28,0.4922,0.5473,243,9,0.0357,54.0885,True,False,False
+defect_false_notes,"5c COCOLA, drums against the rest",cocola_drums_E,E,1,115,28,0.7155,0.6461,243,9,0.25,59.3581,True,False,False
+defect_false_notes,"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,113,27,0.6493,0.5133,226,9,0.1481,55.6609,True,False,False
+defect_false_notes,"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,115,26,0.6589,0.6255,243,9,0.2308,57.7098,True,False,False
+defect_false_notes,"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,115,28,0.5183,0.5309,243,9,0.2143,49.4742,True,False,False
+defect_false_notes,"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,93,23,0.6157,0.7349,166,9,0.3913,48.1547,True,False,False
+defect_false_notes,"5c COCOLA, vocals against the rest",cocola_vocals_Z,Z,1,30,11,0.8212,1.0,15,3,0.5455,49.981,True,True,False
+defect_false_notes,8d Dip,dip_E,E,-1,115,28,0.4638,0.6276,243,9,0.1071,0.25,True,False,False
+defect_false_notes,8d Dip,dip_W8,W8,-1,115,28,0.3475,0.5453,243,9,0.0714,0.2,True,False,False
+defect_false_notes,8d Dip,dip_Z,Z,-1,115,28,0.3537,0.5309,243,9,0.0714,0.175,True,False,False
+defect_false_notes,1e FAD MERT,fad_mert_E,E,-1,115,28,0.2497,0.2963,243,9,0.0,42.4744,True,False,False
+defect_false_notes,1e FAD MERT,fad_mert_W8,W8,-1,115,28,0.3453,0.3992,243,9,0.1071,79.4235,True,False,False
+defect_false_notes,1e FAD MERT,fad_mert_Z,Z,-1,115,28,0.263,0.3251,243,9,0.0,64.947,True,False,False
+defect_false_notes,8e Key (circle of fifths),fifths_E,E,-1,115,28,0.7151,0.6029,243,9,0.1786,3.0,True,False,True
+defect_false_notes,8e Key (circle of fifths),fifths_W8,W8,-1,115,28,0.4231,0.5638,243,9,0.0,4.0,True,False,True
+defect_false_notes,8e Key (circle of fifths),fifths_Z,Z,-1,115,28,0.697,0.6358,243,9,0.2143,3.0,True,False,True
+defect_false_notes,Gate: drop-out (s),gate_dip_s,Z,-1,115,28,0.3581,0.5288,243,9,0.0714,0.175,True,False,False
+defect_false_notes,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,115,28,0.6248,0.5617,243,9,0.1786,2.2,True,False,False
+defect_false_notes,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,115,28,0.4648,0.6235,243,9,0.0357,6.35,True,False,False
+defect_false_notes,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,115,28,0.5245,0.7037,243,9,0.2143,-16.3,True,False,False
+defect_false_notes,Gate: voice in the zone (s),gate_voice_s,Z,-1,115,28,0.5581,0.572,243,9,0.2143,0.0,True,False,False
+defect_false_notes,Full-system gates: number of refusals,gates_failures,Z,-1,115,28,0.6248,0.6543,243,9,0.1071,1.0,True,False,False
+defect_false_notes,Full-system gates: passes all three,gates_pass,Z,1,115,28,0.6276,0.6502,243,9,0.0,0.0,True,False,False
+defect_false_notes,6b Harmonicity,harmonicity_E,E,1,115,28,0.6068,0.2263,243,9,0.0,0.3438,True,False,True
+defect_false_notes,6b Harmonicity,harmonicity_W8,W8,1,115,28,0.468,0.2798,243,9,0.0,0.3033,True,False,True
+defect_false_notes,6b Harmonicity,harmonicity_WA,WA,1,115,28,0.6391,0.3292,243,9,0.1429,0.3399,True,False,True
+defect_false_notes,6b Harmonicity,harmonicity_Z,Z,1,115,28,0.5748,0.2181,243,9,0.0357,0.2828,True,False,True
+defect_false_notes,1b KAD CLAP,kad_clap_E,E,-1,115,28,0.377,0.4815,243,9,0.0357,430.6506,True,False,False
+defect_false_notes,1b KAD CLAP,kad_clap_W8,W8,-1,115,28,0.5183,0.5967,243,9,0.1429,755.5272,True,False,False
+defect_false_notes,1b KAD CLAP,kad_clap_Z,Z,-1,115,28,0.4804,0.6173,243,9,0.1786,608.6392,True,False,False
+defect_false_notes,1d KAD MERT,kad_mert_E,E,-1,115,28,0.195,0.3169,243,9,0.0,36.0413,True,False,False
+defect_false_notes,1d KAD MERT,kad_mert_W8,W8,-1,115,28,0.3553,0.4444,243,9,0.0357,75.7608,True,False,False
+defect_false_notes,1d KAD MERT,kad_mert_Z,Z,-1,115,28,0.1689,0.2551,243,9,0.0,61.1776,True,False,False
+defect_false_notes,8c Level jump,level_jump_E,E,-1,115,28,0.3158,0.4321,243,9,0.0,16.6643,True,False,False
+defect_false_notes,8c Level jump,level_jump_W8,W8,-1,115,28,0.473,0.5267,243,9,0.0357,15.3547,True,False,False
+defect_false_notes,8c Level jump,level_jump_Z,Z,-1,115,28,0.5652,0.4198,243,9,0.0714,12.6457,True,False,False
+defect_false_notes,3b MuQ-Eval,muqeval_MI_E,E,1,115,28,0.4385,0.4856,243,9,0.0714,3.9028,True,False,False
+defect_false_notes,3b MuQ-Eval,muqeval_MI_W8,W8,1,115,28,0.4398,0.4979,243,9,0.1786,3.3789,True,False,False
+defect_false_notes,3b MuQ-Eval,muqeval_MI_Z,Z,1,115,28,0.6158,0.5967,243,9,0.25,3.8292,True,False,False
+defect_false_notes,7a Phase error at the arrival,phase_at_arrival,arrival,-1,115,28,0.5484,0.4897,243,9,0.1071,0.401,True,False,False
+defect_false_notes,6a Roughness,roughness_E,E,-1,115,28,0.3534,0.5926,243,9,0.0,0.4979,True,False,True
+defect_false_notes,6a Roughness,roughness_W8,W8,-1,115,28,0.5236,0.6502,243,9,0.1786,0.4977,True,False,True
+defect_false_notes,6a Roughness,roughness_WA,WA,-1,115,28,0.3503,0.5679,243,9,0.0714,0.4985,True,False,True
+defect_false_notes,6a Roughness,roughness_Z,Z,-1,115,28,0.409,0.6091,243,9,0.0714,0.4976,True,False,True
+defect_false_notes,3a SongEval clarity,se_clarity_E,E,1,115,28,0.3252,0.4609,243,9,0.1071,2.9731,True,False,False
+defect_false_notes,3a SongEval clarity,se_clarity_W8,W8,1,115,28,0.3351,0.4115,243,9,0.1786,2.4784,True,False,False
+defect_false_notes,3a SongEval clarity,se_clarity_Z,Z,1,115,28,0.5217,0.4074,243,9,0.2143,2.5533,True,False,False
+defect_false_notes,3a SongEval coherence,se_coherence_E,E,1,115,28,0.3696,0.5185,243,9,0.1429,3.3951,True,False,False
+defect_false_notes,3a SongEval coherence,se_coherence_W8,W8,1,115,28,0.336,0.428,243,9,0.1071,2.7231,True,False,False
+defect_false_notes,3a SongEval coherence,se_coherence_Z,Z,1,115,28,0.5696,0.4362,243,9,0.25,2.9175,True,False,False
+defect_false_notes,3a SongEval memorability,se_memorability_E,E,1,115,28,0.4304,0.5597,243,9,0.1071,3.1796,True,False,False
+defect_false_notes,3a SongEval memorability,se_memorability_W8,W8,1,115,28,0.382,0.4198,243,9,0.1071,2.6297,True,False,False
+defect_false_notes,3a SongEval memorability,se_memorability_Z,Z,1,115,28,0.5789,0.3951,243,9,0.25,2.7015,True,False,False
+defect_false_notes,3a SongEval musicality,se_musicality_E,E,1,115,28,0.3531,0.5638,243,9,0.1429,3.0083,True,False,False
+defect_false_notes,3a SongEval musicality,se_musicality_W8,W8,1,115,28,0.3627,0.4774,243,9,0.1071,2.6475,True,False,False
+defect_false_notes,3a SongEval musicality,se_musicality_Z,Z,1,115,28,0.5568,0.4486,243,9,0.2857,2.6911,True,False,False
+defect_false_notes,3a SongEval naturalness,se_naturalness_E,E,1,115,28,0.3773,0.4115,243,9,0.0714,2.9894,True,False,False
+defect_false_notes,3a SongEval naturalness,se_naturalness_W8,W8,1,115,28,0.3661,0.4115,243,9,0.1429,2.536,True,False,False
+defect_false_notes,3a SongEval naturalness,se_naturalness_Z,Z,1,115,28,0.5714,0.3992,243,9,0.1429,2.5802,True,False,False
+defect_false_notes,7b Tempo stability (CV),tempo_cv_E,E,-1,115,28,0.6196,0.572,243,9,0.1429,0.0534,True,False,False
+defect_false_notes,7b Tempo stability (CV),tempo_cv_W8,W8,-1,115,28,0.627,0.5432,243,9,0.1071,0.0486,True,False,False
+defect_false_notes,7b Tempo stability (CV),tempo_cv_Z,Z,-1,115,28,0.6932,0.6914,243,9,0.1071,0.0674,True,False,False
+defect_false_notes,8b Timbre slope,timbre_slope_E,E,-1,115,28,0.5457,0.4609,243,9,0.0714,70.6313,True,False,False
+defect_false_notes,8b Timbre slope,timbre_slope_W8,W8,-1,115,28,0.5208,0.4362,243,9,0.1071,66.3975,True,False,False
+defect_false_notes,8b Timbre slope,timbre_slope_Z,Z,-1,115,28,0.6217,0.6008,243,9,0.1071,59.5355,True,False,False
+defect_false_notes,4 TuneJury,tunejury_E,E,1,115,28,0.5323,0.5844,243,9,0.2143,1.0154,True,False,False
+defect_false_notes,4 TuneJury,tunejury_W8,W8,1,115,28,0.5071,0.6543,243,9,0.1786,-0.5058,True,False,False
+defect_false_notes,4 TuneJury,tunejury_Z,Z,1,115,28,0.5789,0.6708,243,9,0.2857,0.7906,True,False,False
+defect_not_in_rhythm,8a The precedence judge,J_arrival,arrival,1,124,8,0.6099,0.6959,148,5,0.375,27.8299,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_entry,entry,1,124,8,0.2409,0.3851,148,5,0.0,26.7424,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_inside_mean,Z,1,95,4,0.3789,0.4783,46,4,0.0,33.0573,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_inside_min,Z,1,95,4,0.5263,0.6957,46,4,0.25,18.7107,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_mean_E,E,1,124,8,0.3185,0.2905,148,5,0.0,35.9153,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_mean_W8,W8,1,124,8,0.4577,0.6014,148,5,0.0,32.9032,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_min_E,E,1,124,8,0.4859,0.4122,148,5,0.125,13.9438,False,False,False
+defect_not_in_rhythm,8a The precedence judge,J_min_W8,W8,1,124,8,0.4153,0.5608,148,5,0.125,20.6433,False,False,False
+defect_not_in_rhythm,2 Audiobox CE (enjoyment),ab_CE_E,E,1,124,20,0.4855,0.3581,229,8,0.1,7.197,True,False,False
+defect_not_in_rhythm,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,124,20,0.4407,0.3406,229,8,0.15,7.1212,True,False,False
+defect_not_in_rhythm,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,124,20,0.4621,0.3319,229,8,0.0,7.2185,True,False,False
+defect_not_in_rhythm,2 Audiobox CU (usefulness),ab_CU_E,E,1,124,20,0.4306,0.3231,229,8,0.05,7.5613,True,False,False
+defect_not_in_rhythm,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,124,20,0.4694,0.4891,229,8,0.1,7.5904,True,False,False
+defect_not_in_rhythm,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,124,20,0.4532,0.393,229,8,0.1,7.647,True,False,False
+defect_not_in_rhythm,2 Audiobox PC (complexity),ab_PC_E,E,1,124,20,0.3282,0.5546,229,8,0.05,6.2316,True,False,False
+defect_not_in_rhythm,2 Audiobox PC (complexity),ab_PC_W8,W8,1,124,20,0.4133,0.4192,229,8,0.05,6.2329,True,False,False
+defect_not_in_rhythm,2 Audiobox PC (complexity),ab_PC_Z,Z,1,124,20,0.3802,0.5284,229,8,0.05,5.7595,True,False,False
+defect_not_in_rhythm,2 Audiobox PQ (production quality),ab_PQ_E,E,1,124,20,0.3931,0.4061,229,8,0.0,7.6588,True,False,False
+defect_not_in_rhythm,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,124,20,0.3839,0.4803,229,8,0.0,7.6697,True,False,False
+defect_not_in_rhythm,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,124,20,0.4359,0.4541,229,8,0.05,7.6621,True,False,False
+defect_not_in_rhythm,"1c CLAP, zone against A",clap_AZ,Z,1,124,8,0.4052,0.4865,148,5,0.0,0.4718,False,False,False
+defect_not_in_rhythm,"1c CLAP, zone against B",clap_ZB,Z,1,124,8,0.2863,0.5608,148,5,0.0,0.3644,False,False,False
+defect_not_in_rhythm,"1a CLAP, distance to the reference",clap_dist_E,E,-1,124,8,0.5202,0.5473,148,5,0.0,0.64,False,False,False
+defect_not_in_rhythm,"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,124,8,0.4345,0.4865,148,5,0.0,0.8299,False,False,False
+defect_not_in_rhythm,"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,124,8,0.4264,0.4797,148,5,0.125,0.7054,False,False,False
+defect_not_in_rhythm,"5b COCOLA, end against after",cocola_after_W8,W8,1,124,8,0.4607,0.3108,148,5,0.0,64.1507,False,False,False
+defect_not_in_rhythm,"5b COCOLA, end against after",cocola_after_Z,Z,1,124,8,0.5161,0.6824,148,5,0.0,58.8129,False,False,False
+defect_not_in_rhythm,"5a COCOLA, before against start",cocola_before_W8,W8,1,124,8,0.499,0.6622,148,5,0.0,59.0946,False,False,False
+defect_not_in_rhythm,"5a COCOLA, before against start",cocola_before_Z,Z,1,124,8,0.5837,0.4527,148,5,0.125,54.0885,False,False,False
+defect_not_in_rhythm,"5c COCOLA, drums against the rest",cocola_drums_E,E,1,124,8,0.504,0.5203,148,5,0.125,58.8378,False,False,False
+defect_not_in_rhythm,"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,122,8,0.3863,0.5137,146,5,0.0,55.6609,False,False,False
+defect_not_in_rhythm,"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,124,8,0.4718,0.5473,148,5,0.125,57.1479,False,False,False
+defect_not_in_rhythm,"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,124,8,0.4647,0.6081,148,5,0.0,49.427,False,False,False
+defect_not_in_rhythm,"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,100,8,0.7338,0.7165,127,5,0.25,48.1547,False,False,False
+defect_not_in_rhythm,8d Dip,dip_E,E,-1,124,20,0.6312,0.5895,229,8,0.2,0.25,True,False,False
+defect_not_in_rhythm,8d Dip,dip_W8,W8,-1,124,20,0.502,0.4563,229,8,0.2,0.175,True,False,False
+defect_not_in_rhythm,8d Dip,dip_Z,Z,-1,124,20,0.5633,0.4192,229,8,0.2,0.15,True,False,False
+defect_not_in_rhythm,1e FAD MERT,fad_mert_E,E,-1,124,20,0.3972,0.3057,229,8,0.05,41.6866,True,False,False
+defect_not_in_rhythm,1e FAD MERT,fad_mert_W8,W8,-1,124,20,0.4464,0.4017,229,8,0.0,79.4235,True,False,False
+defect_not_in_rhythm,1e FAD MERT,fad_mert_Z,Z,-1,124,20,0.4339,0.3319,229,8,0.1,63.0146,True,False,False
+defect_not_in_rhythm,8e Key (circle of fifths),fifths_E,E,-1,124,20,0.5415,0.5153,229,8,0.05,3.0,True,False,False
+defect_not_in_rhythm,8e Key (circle of fifths),fifths_W8,W8,-1,124,20,0.6651,0.7838,229,8,0.25,4.0,True,False,False
+defect_not_in_rhythm,8e Key (circle of fifths),fifths_Z,Z,-1,124,20,0.6048,0.6812,229,8,0.05,3.0,True,False,False
+defect_not_in_rhythm,Key of the zone against A (fifths),fifths_zone_A,Z,-1,27,3,0.7716,0.8333,3,1,0.6667,0.0,False,False,False
+defect_not_in_rhythm,Key of the zone against B (fifths),fifths_zone_B,Z,-1,27,3,0.8889,0.8333,3,1,0.0,5.0,False,False,False
+defect_not_in_rhythm,Gate: drop-out (s),gate_dip_s,Z,-1,124,20,0.5748,0.417,229,8,0.2,0.15,True,False,False
+defect_not_in_rhythm,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,124,20,0.4619,0.5546,229,8,0.0,2.2,True,False,False
+defect_not_in_rhythm,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,124,20,0.4478,0.548,229,8,0.05,6.34,True,False,False
+defect_not_in_rhythm,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,124,20,0.5522,0.3559,229,8,0.15,-16.3,True,False,False
+defect_not_in_rhythm,Gate: voice in the zone (s),gate_voice_s,Z,-1,124,20,0.5266,0.476,229,8,0.15,0.0,True,False,False
+defect_not_in_rhythm,Full-system gates: number of refusals,gates_failures,Z,-1,124,20,0.5236,0.5218,229,8,0.15,1.0,True,False,False
+defect_not_in_rhythm,Full-system gates: passes all three,gates_pass,Z,1,124,20,0.5008,0.5153,229,8,0.0,0.0,True,False,False
+defect_not_in_rhythm,6b Harmonicity,harmonicity_E,E,1,124,20,0.4302,0.3886,229,8,0.0,0.3446,True,False,False
+defect_not_in_rhythm,6b Harmonicity,harmonicity_W8,W8,1,124,20,0.4222,0.4192,229,8,0.0,0.3075,True,False,False
+defect_not_in_rhythm,6b Harmonicity,harmonicity_WA,WA,1,124,20,0.498,0.4585,229,8,0.1,0.3392,True,False,False
+defect_not_in_rhythm,6b Harmonicity,harmonicity_Z,Z,1,124,20,0.4306,0.3188,229,8,0.1,0.292,True,False,False
+defect_not_in_rhythm,1b KAD CLAP,kad_clap_E,E,-1,124,8,0.6764,0.6284,148,5,0.0,430.6506,False,False,False
+defect_not_in_rhythm,1b KAD CLAP,kad_clap_W8,W8,-1,124,8,0.4284,0.473,148,5,0.0,754.3359,False,False,False
+defect_not_in_rhythm,1b KAD CLAP,kad_clap_Z,Z,-1,124,8,0.5544,0.5676,148,5,0.0,621.3309,False,False,False
+defect_not_in_rhythm,1d KAD MERT,kad_mert_E,E,-1,124,20,0.4016,0.3668,229,8,0.1,34.6046,True,False,False
+defect_not_in_rhythm,1d KAD MERT,kad_mert_W8,W8,-1,124,20,0.4222,0.3886,229,8,0.0,74.1823,True,False,False
+defect_not_in_rhythm,1d KAD MERT,kad_mert_Z,Z,-1,124,20,0.4282,0.3886,229,8,0.1,57.9325,True,False,False
+defect_not_in_rhythm,8c Level jump,level_jump_E,E,-1,124,20,0.3583,0.3515,229,8,0.0,16.6433,True,False,False
+defect_not_in_rhythm,8c Level jump,level_jump_W8,W8,-1,124,20,0.3375,0.4279,229,8,0.0,15.3547,True,False,False
+defect_not_in_rhythm,8c Level jump,level_jump_Z,Z,-1,124,20,0.3089,0.476,229,8,0.05,12.6457,True,False,False
+defect_not_in_rhythm,3b MuQ-Eval,muqeval_MI_E,E,1,124,8,0.5494,0.3514,148,5,0.125,3.9184,False,False,False
+defect_not_in_rhythm,3b MuQ-Eval,muqeval_MI_W8,W8,1,124,8,0.5484,0.473,148,5,0.0,3.3789,False,False,False
+defect_not_in_rhythm,3b MuQ-Eval,muqeval_MI_Z,Z,1,124,8,0.4264,0.3311,148,5,0.0,3.742,False,False,False
+defect_not_in_rhythm,7a Phase error at the arrival,phase_at_arrival,arrival,-1,124,20,0.5327,0.4148,229,8,0.1,0.4213,True,False,True
+defect_not_in_rhythm,6a Roughness,roughness_E,E,-1,124,20,0.5395,0.5939,229,8,0.2,0.4979,True,False,False
+defect_not_in_rhythm,6a Roughness,roughness_W8,W8,-1,124,20,0.5552,0.6419,229,8,0.05,0.4978,True,False,False
+defect_not_in_rhythm,6a Roughness,roughness_WA,WA,-1,124,20,0.5444,0.4105,229,8,0.15,0.4985,True,False,False
+defect_not_in_rhythm,6a Roughness,roughness_Z,Z,-1,124,20,0.6351,0.6769,229,8,0.15,0.4975,True,False,False
+defect_not_in_rhythm,3a SongEval clarity,se_clarity_E,E,1,124,8,0.5665,0.4054,148,5,0.125,2.9731,False,False,False
+defect_not_in_rhythm,3a SongEval clarity,se_clarity_W8,W8,1,124,8,0.4778,0.3311,148,5,0.0,2.5531,False,False,False
+defect_not_in_rhythm,3a SongEval clarity,se_clarity_Z,Z,1,124,8,0.4173,0.4189,148,5,0.0,2.5533,False,False,False
+defect_not_in_rhythm,3a SongEval coherence,se_coherence_E,E,1,124,8,0.5312,0.3986,148,5,0.0,3.3951,False,False,False
+defect_not_in_rhythm,3a SongEval coherence,se_coherence_W8,W8,1,124,8,0.5312,0.4392,148,5,0.0,2.7331,False,False,False
+defect_not_in_rhythm,3a SongEval coherence,se_coherence_Z,Z,1,124,8,0.4264,0.4527,148,5,0.0,2.9175,False,False,False
+defect_not_in_rhythm,3a SongEval memorability,se_memorability_E,E,1,124,8,0.5565,0.5068,148,5,0.0,3.1796,False,False,False
+defect_not_in_rhythm,3a SongEval memorability,se_memorability_W8,W8,1,124,8,0.496,0.3041,148,5,0.0,2.6611,False,False,False
+defect_not_in_rhythm,3a SongEval memorability,se_memorability_Z,Z,1,124,8,0.3498,0.4257,148,5,0.0,2.7003,False,False,False
+defect_not_in_rhythm,3a SongEval musicality,se_musicality_E,E,1,124,8,0.5565,0.4797,148,5,0.0,2.9968,False,False,False
+defect_not_in_rhythm,3a SongEval musicality,se_musicality_W8,W8,1,124,8,0.5192,0.4392,148,5,0.0,2.6506,False,False,False
+defect_not_in_rhythm,3a SongEval musicality,se_musicality_Z,Z,1,124,8,0.376,0.4392,148,5,0.0,2.6897,False,False,False
+defect_not_in_rhythm,3a SongEval naturalness,se_naturalness_E,E,1,124,8,0.5796,0.4054,148,5,0.125,2.9894,False,False,False
+defect_not_in_rhythm,3a SongEval naturalness,se_naturalness_W8,W8,1,124,8,0.5091,0.3311,148,5,0.0,2.5525,False,False,False
+defect_not_in_rhythm,3a SongEval naturalness,se_naturalness_Z,Z,1,124,8,0.3558,0.3716,148,5,0.0,2.5855,False,False,False
+defect_not_in_rhythm,7b Tempo stability (CV),tempo_cv_E,E,-1,124,20,0.5556,0.559,229,8,0.15,0.0534,True,False,True
+defect_not_in_rhythm,7b Tempo stability (CV),tempo_cv_W8,W8,-1,124,20,0.5859,0.441,229,8,0.1,0.0486,True,False,True
+defect_not_in_rhythm,7b Tempo stability (CV),tempo_cv_Z,Z,-1,124,20,0.5093,0.5328,229,8,0.0,0.0699,True,False,True
+defect_not_in_rhythm,Tempo of the zone against A (gap),tempo_gap_zone_A,Z,-1,27,3,0.5926,1.0,3,1,0.0,0.0394,False,False,True
+defect_not_in_rhythm,Tempo of the zone against B (gap),tempo_gap_zone_B,Z,-1,27,3,0.142,0.3333,3,1,0.0,0.0442,False,False,True
+defect_not_in_rhythm,8b Timbre slope,timbre_slope_E,E,-1,124,20,0.4704,0.5655,229,8,0.1,70.6313,True,False,False
+defect_not_in_rhythm,8b Timbre slope,timbre_slope_W8,W8,-1,124,20,0.3317,0.3297,229,8,0.0,68.8961,True,False,False
+defect_not_in_rhythm,8b Timbre slope,timbre_slope_Z,Z,-1,124,20,0.4581,0.4585,229,8,0.05,59.892,True,False,False
+defect_not_in_rhythm,4 TuneJury,tunejury_E,E,1,124,8,0.4284,0.4189,148,5,0.0,1.0098,False,False,False
+defect_not_in_rhythm,4 TuneJury,tunejury_W8,W8,1,124,8,0.4375,0.4932,148,5,0.125,-0.5058,False,False,False
+defect_not_in_rhythm,4 TuneJury,tunejury_Z,Z,1,124,8,0.4103,0.5676,148,5,0.0,0.7003,False,False,False
+defect_damaged_sound,8a The precedence judge,J_arrival,arrival,1,121,11,0.722,0.725,200,5,0.4545,28.239,True,False,False
+defect_damaged_sound,8a The precedence judge,J_entry,entry,1,121,11,0.3734,0.465,200,5,0.0,26.7424,True,False,False
+defect_damaged_sound,8a The precedence judge,J_inside_mean,Z,1,92,6,0.5036,0.473,74,4,0.0,33.0573,False,False,False
+defect_damaged_sound,8a The precedence judge,J_inside_min,Z,1,92,6,0.5036,0.473,74,4,0.1667,19.9896,False,False,False
+defect_damaged_sound,8a The precedence judge,J_mean_E,E,1,121,11,0.5049,0.53,200,5,0.0,35.9153,True,False,False
+defect_damaged_sound,8a The precedence judge,J_mean_W8,W8,1,121,11,0.6702,0.745,200,5,0.2727,33.0985,True,False,False
+defect_damaged_sound,8a The precedence judge,J_min_E,E,1,121,11,0.6822,0.785,200,5,0.0909,13.9438,True,False,False
+defect_damaged_sound,8a The precedence judge,J_min_W8,W8,1,121,11,0.7686,0.735,200,5,0.3636,20.6433,True,True,False
+defect_damaged_sound,2 Audiobox CE (enjoyment),ab_CE_E,E,1,121,30,0.4521,0.2657,508,6,0.1,7.197,True,False,True
+defect_damaged_sound,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,121,30,0.4014,0.2697,508,6,0.0667,7.1212,True,False,True
+defect_damaged_sound,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,121,30,0.4201,0.3386,508,6,0.1,7.2185,True,False,True
+defect_damaged_sound,2 Audiobox CU (usefulness),ab_CU_E,E,1,121,30,0.4675,0.3268,508,6,0.1333,7.5617,True,False,True
+defect_damaged_sound,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,121,30,0.3915,0.3327,508,6,0.1333,7.5904,True,False,True
+defect_damaged_sound,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,121,30,0.4606,0.3307,508,6,0.1333,7.647,True,False,True
+defect_damaged_sound,2 Audiobox PC (complexity),ab_PC_E,E,1,121,30,0.3419,0.3484,508,6,0.0667,6.2316,True,False,False
+defect_damaged_sound,2 Audiobox PC (complexity),ab_PC_W8,W8,1,121,30,0.4725,0.4764,508,6,0.1,6.2329,True,False,False
+defect_damaged_sound,2 Audiobox PC (complexity),ab_PC_Z,Z,1,121,30,0.4154,0.4606,508,6,0.1667,5.785,True,False,False
+defect_damaged_sound,2 Audiobox PQ (production quality),ab_PQ_E,E,1,121,30,0.5033,0.2421,508,6,0.1,7.6588,True,False,True
+defect_damaged_sound,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,121,30,0.3713,0.3012,508,6,0.1,7.6697,True,False,True
+defect_damaged_sound,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,121,30,0.4631,0.2953,508,6,0.1333,7.6621,True,False,True
+defect_damaged_sound,"1c CLAP, zone against A",clap_AZ,Z,1,121,11,0.4606,0.67,200,5,0.0909,0.4758,True,False,False
+defect_damaged_sound,"1c CLAP, zone against B",clap_ZB,Z,1,121,11,0.4771,0.675,200,5,0.1818,0.3695,True,False,False
+defect_damaged_sound,"1a CLAP, distance to the reference",clap_dist_E,E,-1,121,11,0.5718,0.385,200,5,0.0909,0.6397,True,False,False
+defect_damaged_sound,"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,121,11,0.5537,0.545,200,5,0.1818,0.8297,True,False,False
+defect_damaged_sound,"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,121,11,0.4838,0.41,200,5,0.1818,0.7051,True,False,False
+defect_damaged_sound,"5b COCOLA, end against after",cocola_after_W8,W8,1,121,11,0.5192,0.235,200,5,0.1818,64.292,True,False,False
+defect_damaged_sound,"5b COCOLA, end against after",cocola_after_Z,Z,1,121,11,0.553,0.455,200,5,0.1818,58.838,True,False,False
+defect_damaged_sound,"5a COCOLA, before against start",cocola_before_W8,W8,1,121,11,0.5349,0.64,200,5,0.1818,59.3391,True,False,False
+defect_damaged_sound,"5a COCOLA, before against start",cocola_before_Z,Z,1,121,11,0.6401,0.64,200,5,0.2727,54.6277,True,False,False
+defect_damaged_sound,"5c COCOLA, drums against the rest",cocola_drums_E,E,1,121,11,0.4343,0.42,200,5,0.0,58.2746,True,False,False
+defect_damaged_sound,"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,119,11,0.398,0.515,200,5,0.1818,55.6609,True,False,False
+defect_damaged_sound,"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,121,11,0.4921,0.58,200,5,0.0,57.0437,True,False,False
+defect_damaged_sound,"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,121,11,0.6048,0.665,200,5,0.2727,49.8005,True,False,False
+defect_damaged_sound,"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,98,10,0.6316,0.5176,170,4,0.3,48.0513,True,False,False
+defect_damaged_sound,"5c COCOLA, vocals against the rest",cocola_vocals_Z,Z,1,31,2,0.5806,0.1667,6,2,0.0,49.981,False,False,False
+defect_damaged_sound,8d Dip,dip_E,E,-1,121,30,0.7275,0.5581,508,6,0.3333,0.25,True,False,False
+defect_damaged_sound,8d Dip,dip_W8,W8,-1,121,30,0.5182,0.4409,508,6,0.2667,0.15,True,False,False
+defect_damaged_sound,8d Dip,dip_Z,Z,-1,121,30,0.5944,0.4262,508,6,0.3667,0.15,True,False,False
+defect_damaged_sound,1e FAD MERT,fad_mert_E,E,-1,121,30,0.6512,0.3524,508,6,0.0333,42.2973,True,False,True
+defect_damaged_sound,1e FAD MERT,fad_mert_W8,W8,-1,121,30,0.6278,0.4626,508,6,0.1,79.4235,True,False,True
+defect_damaged_sound,1e FAD MERT,fad_mert_Z,Z,-1,121,30,0.627,0.3622,508,6,0.0667,63.912,True,False,True
+defect_damaged_sound,8e Key (circle of fifths),fifths_E,E,-1,121,30,0.4638,0.5167,508,6,0.0333,3.0,True,False,False
+defect_damaged_sound,8e Key (circle of fifths),fifths_W8,W8,-1,121,30,0.5972,0.5266,508,6,0.0,4.0,True,False,False
+defect_damaged_sound,8e Key (circle of fifths),fifths_Z,Z,-1,121,30,0.4607,0.437,508,6,0.0333,3.0,True,False,False
+defect_damaged_sound,Key of the zone against A (fifths),fifths_zone_A,Z,-1,27,4,0.463,0.5,4,1,0.0,0.0,False,False,False
+defect_damaged_sound,Key of the zone against B (fifths),fifths_zone_B,Z,-1,27,4,0.7778,0.5,4,1,0.0,5.0,False,False,False
+defect_damaged_sound,Gate: drop-out (s),gate_dip_s,Z,-1,121,30,0.5992,0.4262,508,6,0.3667,0.15,True,False,False
+defect_damaged_sound,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,121,30,0.4848,0.4961,508,6,0.1,2.1,True,False,False
+defect_damaged_sound,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,121,30,0.4085,0.3533,508,6,0.0,6.34,True,False,False
+defect_damaged_sound,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,121,30,0.5875,0.5719,508,6,0.2,-18.2,True,False,False
+defect_damaged_sound,Gate: voice in the zone (s),gate_voice_s,Z,-1,121,30,0.5369,0.564,508,6,0.1667,0.0,True,False,False
+defect_damaged_sound,Full-system gates: number of refusals,gates_failures,Z,-1,121,30,0.6387,0.6457,508,6,0.2333,1.0,True,False,False
+defect_damaged_sound,Full-system gates: passes all three,gates_pass,Z,1,121,30,0.6022,0.6033,508,6,0.0,0.0,True,False,False
+defect_damaged_sound,6b Harmonicity,harmonicity_E,E,1,121,30,0.3598,0.4409,508,6,0.0,0.3446,True,False,False
+defect_damaged_sound,6b Harmonicity,harmonicity_W8,W8,1,121,30,0.489,0.6181,508,6,0.0,0.3075,True,False,False
+defect_damaged_sound,6b Harmonicity,harmonicity_WA,WA,1,121,30,0.3237,0.4075,508,6,0.0667,0.3399,True,False,False
+defect_damaged_sound,6b Harmonicity,harmonicity_Z,Z,1,121,30,0.3793,0.4508,508,6,0.0,0.292,True,False,False
+defect_damaged_sound,1b KAD CLAP,kad_clap_E,E,-1,121,11,0.6116,0.405,200,5,0.1818,426.0388,True,False,True
+defect_damaged_sound,1b KAD CLAP,kad_clap_W8,W8,-1,121,11,0.5545,0.535,200,5,0.1818,753.8288,True,False,True
+defect_damaged_sound,1b KAD CLAP,kad_clap_Z,Z,-1,121,11,0.5199,0.36,200,5,0.0909,608.6392,True,False,True
+defect_damaged_sound,1d KAD MERT,kad_mert_E,E,-1,121,30,0.6862,0.4094,508,6,0.2,34.6046,True,False,True
+defect_damaged_sound,1d KAD MERT,kad_mert_W8,W8,-1,121,30,0.6405,0.437,508,6,0.0667,74.1823,True,False,True
+defect_damaged_sound,1d KAD MERT,kad_mert_Z,Z,-1,121,30,0.6342,0.3661,508,6,0.1,57.9325,True,False,True
+defect_damaged_sound,8c Level jump,level_jump_E,E,-1,121,30,0.4201,0.3484,508,6,0.0,16.6433,True,False,False
+defect_damaged_sound,8c Level jump,level_jump_W8,W8,-1,121,30,0.3154,0.3839,508,6,0.0,15.3547,True,False,False
+defect_damaged_sound,8c Level jump,level_jump_Z,Z,-1,121,30,0.3835,0.5748,508,6,0.0667,12.2871,True,False,False
+defect_damaged_sound,3b MuQ-Eval,muqeval_MI_E,E,1,121,11,0.6657,0.395,200,5,0.1818,3.9586,True,False,True
+defect_damaged_sound,3b MuQ-Eval,muqeval_MI_W8,W8,1,121,11,0.7198,0.565,200,5,0.1818,3.3789,True,False,True
+defect_damaged_sound,3b MuQ-Eval,muqeval_MI_Z,Z,1,121,11,0.5417,0.455,200,5,0.0909,3.8247,True,False,True
+defect_damaged_sound,7a Phase error at the arrival,phase_at_arrival,arrival,-1,121,30,0.4585,0.2884,508,6,0.0,0.4213,True,False,False
+defect_damaged_sound,6a Roughness,roughness_E,E,-1,121,30,0.6066,0.4843,508,6,0.1667,0.4979,True,False,False
+defect_damaged_sound,6a Roughness,roughness_W8,W8,-1,121,30,0.4152,0.4488,508,6,0.0333,0.4978,True,False,False
+defect_damaged_sound,6a Roughness,roughness_WA,WA,-1,121,30,0.5884,0.4252,508,6,0.1333,0.4985,True,False,False
+defect_damaged_sound,6a Roughness,roughness_Z,Z,-1,121,30,0.4868,0.5039,508,6,0.1333,0.4975,True,False,False
+defect_damaged_sound,3a SongEval clarity,se_clarity_E,E,1,121,11,0.6461,0.59,200,5,0.0909,2.9731,True,False,True
+defect_damaged_sound,3a SongEval clarity,se_clarity_W8,W8,1,121,11,0.5455,0.29,200,5,0.0909,2.5531,True,False,True
+defect_damaged_sound,3a SongEval clarity,se_clarity_Z,Z,1,121,11,0.4591,0.41,200,5,0.0,2.5533,True,False,True
+defect_damaged_sound,3a SongEval coherence,se_coherence_E,E,1,121,11,0.5755,0.61,200,5,0.0,3.3951,True,False,True
+defect_damaged_sound,3a SongEval coherence,se_coherence_W8,W8,1,121,11,0.5252,0.235,200,5,0.0909,2.7331,True,False,True
+defect_damaged_sound,3a SongEval coherence,se_coherence_Z,Z,1,121,11,0.5297,0.58,200,5,0.0909,2.9426,True,False,True
+defect_damaged_sound,3a SongEval memorability,se_memorability_E,E,1,121,11,0.6168,0.66,200,5,0.0909,3.1796,True,False,True
+defect_damaged_sound,3a SongEval memorability,se_memorability_W8,W8,1,121,11,0.5522,0.205,200,5,0.0909,2.6611,True,False,True
+defect_damaged_sound,3a SongEval memorability,se_memorability_Z,Z,1,121,11,0.4823,0.585,200,5,0.0909,2.7015,True,False,True
+defect_damaged_sound,3a SongEval musicality,se_musicality_E,E,1,121,11,0.5575,0.505,200,5,0.0,2.9968,True,False,True
+defect_damaged_sound,3a SongEval musicality,se_musicality_W8,W8,1,121,11,0.5056,0.26,200,5,0.0909,2.6506,True,False,True
+defect_damaged_sound,3a SongEval musicality,se_musicality_Z,Z,1,121,11,0.4455,0.435,200,5,0.0909,2.6911,True,False,True
+defect_damaged_sound,3a SongEval naturalness,se_naturalness_E,E,1,121,11,0.6273,0.59,200,5,0.2727,2.994,True,False,True
+defect_damaged_sound,3a SongEval naturalness,se_naturalness_W8,W8,1,121,11,0.5612,0.235,200,5,0.0909,2.5525,True,False,True
+defect_damaged_sound,3a SongEval naturalness,se_naturalness_Z,Z,1,121,11,0.4921,0.52,200,5,0.0909,2.5969,True,False,True
+defect_damaged_sound,7b Tempo stability (CV),tempo_cv_E,E,-1,121,30,0.4453,0.4596,508,6,0.0,0.0534,True,False,False
+defect_damaged_sound,7b Tempo stability (CV),tempo_cv_W8,W8,-1,121,30,0.5131,0.4852,508,6,0.0667,0.0486,True,False,False
+defect_damaged_sound,7b Tempo stability (CV),tempo_cv_Z,Z,-1,121,30,0.5569,0.6811,508,6,0.0667,0.0674,True,False,False
+defect_damaged_sound,Tempo of the zone against A (gap),tempo_gap_zone_A,Z,-1,27,4,0.5741,0.5,4,1,0.0,0.0394,False,False,False
+defect_damaged_sound,Tempo of the zone against B (gap),tempo_gap_zone_B,Z,-1,27,4,0.1389,0.125,4,1,0.0,0.0442,False,False,False
+defect_damaged_sound,8b Timbre slope,timbre_slope_E,E,-1,121,30,0.4446,0.5413,508,6,0.0333,70.6313,True,False,False
+defect_damaged_sound,8b Timbre slope,timbre_slope_W8,W8,-1,121,30,0.4567,0.4429,508,6,0.0,68.8961,True,False,False
+defect_damaged_sound,8b Timbre slope,timbre_slope_Z,Z,-1,121,30,0.5457,0.5787,508,6,0.0333,59.892,True,False,False
+defect_damaged_sound,4 TuneJury,tunejury_E,E,1,121,11,0.417,0.335,200,5,0.0,1.0098,True,False,False
+defect_damaged_sound,4 TuneJury,tunejury_W8,W8,1,121,11,0.4778,0.44,200,5,0.0909,-0.5058,True,False,False
+defect_damaged_sound,4 TuneJury,tunejury_Z,Z,1,121,11,0.441,0.48,200,5,0.0,0.7003,True,False,False
+defect_empty_or_hole,8a The precedence judge,J_arrival,arrival,1,121,8,0.5981,0.7315,108,4,0.25,28.239,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_entry,entry,1,121,8,0.6198,0.6204,108,4,0.25,26.8484,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_inside_mean,Z,1,91,8,0.7527,0.729,107,4,0.375,33.2567,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_inside_min,Z,1,91,8,0.6813,0.486,107,4,0.125,19.9896,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_mean_E,E,1,121,8,0.6477,0.5463,108,4,0.125,36.1839,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_mean_W8,W8,1,121,8,0.5362,0.4074,108,4,0.125,32.9173,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_min_E,E,1,121,8,0.532,0.3796,108,4,0.125,14.0573,False,False,False
+defect_empty_or_hole,8a The precedence judge,J_min_W8,W8,1,121,8,0.5919,0.537,108,4,0.25,20.8687,False,False,False
+defect_empty_or_hole,2 Audiobox CE (enjoyment),ab_CE_E,E,1,121,55,0.5998,0.7191,947,7,0.2909,7.2854,True,False,False
+defect_empty_or_hole,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,121,55,0.6278,0.7276,947,7,0.2182,7.1367,True,False,False
+defect_empty_or_hole,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,121,55,0.6098,0.7233,947,7,0.2182,7.2642,True,False,False
+defect_empty_or_hole,2 Audiobox CU (usefulness),ab_CU_E,E,1,121,55,0.5851,0.5744,947,7,0.1091,7.5617,True,False,False
+defect_empty_or_hole,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,121,55,0.6108,0.6653,947,7,0.2,7.5953,True,False,False
+defect_empty_or_hole,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,121,55,0.5707,0.6272,947,7,0.1455,7.6657,True,False,False
+defect_empty_or_hole,2 Audiobox PC (complexity),ab_PC_E,E,1,121,55,0.5294,0.491,947,7,0.1455,6.2575,True,False,False
+defect_empty_or_hole,2 Audiobox PC (complexity),ab_PC_W8,W8,1,121,55,0.6186,0.5143,947,7,0.3273,6.2483,True,False,False
+defect_empty_or_hole,2 Audiobox PC (complexity),ab_PC_Z,Z,1,121,55,0.5844,0.5185,947,7,0.2545,5.7765,True,False,False
+defect_empty_or_hole,2 Audiobox PQ (production quality),ab_PQ_E,E,1,121,55,0.5848,0.6283,947,7,0.2,7.675,True,False,False
+defect_empty_or_hole,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,121,55,0.635,0.6874,947,7,0.1455,7.6806,True,False,False
+defect_empty_or_hole,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,121,55,0.6075,0.661,947,7,0.2,7.6654,True,False,False
+defect_empty_or_hole,"1c CLAP, zone against A",clap_AZ,Z,1,121,8,0.6116,0.3611,108,4,0.0,0.4718,False,False,False
+defect_empty_or_hole,"1c CLAP, zone against B",clap_ZB,Z,1,121,8,0.7645,0.6111,108,4,0.5,0.3698,False,False,False
+defect_empty_or_hole,"1a CLAP, distance to the reference",clap_dist_E,E,-1,121,8,0.4143,0.537,108,4,0.0,0.64,False,False,False
+defect_empty_or_hole,"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,121,8,0.5145,0.6389,108,4,0.125,0.8299,False,False,False
+defect_empty_or_hole,"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,121,8,0.4814,0.463,108,4,0.125,0.7054,False,False,False
+defect_empty_or_hole,"5b COCOLA, end against after",cocola_after_W8,W8,1,121,8,0.595,0.6389,108,4,0.125,64.1507,False,False,False
+defect_empty_or_hole,"5b COCOLA, end against after",cocola_after_Z,Z,1,121,8,0.7676,0.5926,108,4,0.25,58.838,False,False,False
+defect_empty_or_hole,"5a COCOLA, before against start",cocola_before_W8,W8,1,121,8,0.6302,0.4722,108,4,0.0,59.0946,False,False,False
+defect_empty_or_hole,"5a COCOLA, before against start",cocola_before_Z,Z,1,121,8,0.4979,0.3519,108,4,0.0,54.0885,False,False,False
+defect_empty_or_hole,"5c COCOLA, drums against the rest",cocola_drums_E,E,1,121,8,0.6777,0.6111,108,4,0.0,58.2746,False,False,False
+defect_empty_or_hole,"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,119,8,0.8403,0.9167,108,4,0.25,55.6609,False,False,False
+defect_empty_or_hole,"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,121,8,0.6074,0.6204,108,4,0.0,57.0437,False,False,False
+defect_empty_or_hole,"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,121,8,0.4463,0.3426,108,4,0.125,49.427,False,False,False
+defect_empty_or_hole,"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,98,6,0.4932,0.6406,64,3,0.1667,47.2706,False,False,False
+defect_empty_or_hole,"5c COCOLA, vocals against the rest",cocola_vocals_Z,Z,1,31,2,0.4194,0.5,4,1,0.0,49.981,False,False,False
+defect_empty_or_hole,8d Dip,dip_E,E,-1,121,55,0.7988,0.8411,947,7,0.6,0.25,True,True,True
+defect_empty_or_hole,8d Dip,dip_W8,W8,-1,121,55,0.64,0.7703,947,7,0.4182,0.175,True,False,True
+defect_empty_or_hole,8d Dip,dip_Z,Z,-1,121,55,0.7717,0.7661,947,7,0.6,0.15,True,True,True
+defect_empty_or_hole,1e FAD MERT,fad_mert_E,E,-1,121,55,0.5761,0.3548,947,7,0.0182,42.2973,True,False,False
+defect_empty_or_hole,1e FAD MERT,fad_mert_W8,W8,-1,121,55,0.5794,0.3347,947,7,0.0727,79.4235,True,False,False
+defect_empty_or_hole,1e FAD MERT,fad_mert_Z,Z,-1,121,55,0.5715,0.3717,947,7,0.0182,63.912,True,False,False
+defect_empty_or_hole,8e Key (circle of fifths),fifths_E,E,-1,121,55,0.5271,0.5581,947,7,0.0545,3.0,True,False,False
+defect_empty_or_hole,8e Key (circle of fifths),fifths_W8,W8,-1,121,55,0.5655,0.4958,947,7,0.0909,4.0,True,False,False
+defect_empty_or_hole,8e Key (circle of fifths),fifths_Z,Z,-1,121,55,0.5697,0.5644,947,7,0.0364,3.0,True,False,False
+defect_empty_or_hole,Gate: drop-out (s),gate_dip_s,Z,-1,121,55,0.811,0.8347,947,7,0.6727,0.15,True,True,True
+defect_empty_or_hole,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,121,55,0.6768,0.6267,947,7,0.3091,2.2,True,False,False
+defect_empty_or_hole,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,121,55,0.6733,0.6547,947,7,0.3273,6.34,True,False,False
+defect_empty_or_hole,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,121,55,0.5679,0.6024,947,7,0.1091,-16.3,True,False,False
+defect_empty_or_hole,Gate: voice in the zone (s),gate_voice_s,Z,-1,121,55,0.4942,0.5354,947,7,0.0909,0.0,True,False,False
+defect_empty_or_hole,Full-system gates: number of refusals,gates_failures,Z,-1,121,55,0.7948,0.8532,947,7,0.4909,1.0,True,True,False
+defect_empty_or_hole,Full-system gates: passes all three,gates_pass,Z,1,121,55,0.695,0.7181,947,7,0.0,0.0,True,False,False
+defect_empty_or_hole,6b Harmonicity,harmonicity_E,E,1,121,55,0.4228,0.2809,947,7,0.0364,0.3456,True,False,False
+defect_empty_or_hole,6b Harmonicity,harmonicity_W8,W8,1,121,55,0.3495,0.2893,947,7,0.0364,0.3104,True,False,False
+defect_empty_or_hole,6b Harmonicity,harmonicity_WA,WA,1,121,55,0.449,0.3136,947,7,0.0545,0.3392,True,False,False
+defect_empty_or_hole,6b Harmonicity,harmonicity_Z,Z,1,121,55,0.4117,0.2809,947,7,0.0364,0.2931,True,False,False
+defect_empty_or_hole,1b KAD CLAP,kad_clap_E,E,-1,121,8,0.3151,0.4444,108,4,0.0,430.6506,False,False,False
+defect_empty_or_hole,1b KAD CLAP,kad_clap_W8,W8,-1,121,8,0.5165,0.6389,108,4,0.125,754.3359,False,False,False
+defect_empty_or_hole,1b KAD CLAP,kad_clap_Z,Z,-1,121,8,0.4298,0.4444,108,4,0.0,621.3309,False,False,False
+defect_empty_or_hole,1d KAD MERT,kad_mert_E,E,-1,121,55,0.5025,0.3347,947,7,0.0364,35.7455,True,False,False
+defect_empty_or_hole,1d KAD MERT,kad_mert_W8,W8,-1,121,55,0.4983,0.2883,947,7,0.0182,74.1823,True,False,False
+defect_empty_or_hole,1d KAD MERT,kad_mert_Z,Z,-1,121,55,0.4585,0.2682,947,7,0.0364,60.6266,True,False,False
+defect_empty_or_hole,8c Level jump,level_jump_E,E,-1,121,55,0.7201,0.6499,947,7,0.3455,16.6433,True,False,True
+defect_empty_or_hole,8c Level jump,level_jump_W8,W8,-1,121,55,0.6738,0.7487,947,7,0.2545,15.1076,True,False,True
+defect_empty_or_hole,8c Level jump,level_jump_Z,Z,-1,121,55,0.7396,0.7455,947,7,0.4364,12.2871,True,False,True
+defect_empty_or_hole,3b MuQ-Eval,muqeval_MI_E,E,1,121,8,0.4948,0.4167,108,4,0.0,3.9028,False,False,False
+defect_empty_or_hole,3b MuQ-Eval,muqeval_MI_W8,W8,1,121,8,0.6105,0.7407,108,4,0.125,3.3789,False,False,False
+defect_empty_or_hole,3b MuQ-Eval,muqeval_MI_Z,Z,1,121,8,0.6622,0.5,108,4,0.0,3.742,False,False,False
+defect_empty_or_hole,7a Phase error at the arrival,phase_at_arrival,arrival,-1,121,55,0.5974,0.6626,947,7,0.1273,0.401,True,False,False
+defect_empty_or_hole,6a Roughness,roughness_E,E,-1,121,55,0.5337,0.5723,947,7,0.1273,0.4979,True,False,False
+defect_empty_or_hole,6a Roughness,roughness_W8,W8,-1,121,55,0.4777,0.5565,947,7,0.0727,0.4978,True,False,False
+defect_empty_or_hole,6a Roughness,roughness_WA,WA,-1,121,55,0.5109,0.4498,947,7,0.0545,0.4985,True,False,False
+defect_empty_or_hole,6a Roughness,roughness_Z,Z,-1,121,55,0.5515,0.6716,947,7,0.1818,0.4976,True,False,False
+defect_empty_or_hole,3a SongEval clarity,se_clarity_E,E,1,121,8,0.532,0.7315,108,4,0.25,2.9799,False,False,False
+defect_empty_or_hole,3a SongEval clarity,se_clarity_W8,W8,1,121,8,0.5475,0.6852,108,4,0.375,2.5761,False,False,False
+defect_empty_or_hole,3a SongEval clarity,se_clarity_Z,Z,1,121,8,0.6167,0.6389,108,4,0.375,2.5749,False,False,False
+defect_empty_or_hole,3a SongEval coherence,se_coherence_E,E,1,121,8,0.4804,0.6574,108,4,0.25,3.422,False,False,False
+defect_empty_or_hole,3a SongEval coherence,se_coherence_W8,W8,1,121,8,0.5548,0.6944,108,4,0.25,2.7351,False,False,False
+defect_empty_or_hole,3a SongEval coherence,se_coherence_Z,Z,1,121,8,0.5537,0.5741,108,4,0.125,2.9175,False,False,False
+defect_empty_or_hole,3a SongEval memorability,se_memorability_E,E,1,121,8,0.5754,0.6944,108,4,0.25,3.198,False,False,False
+defect_empty_or_hole,3a SongEval memorability,se_memorability_W8,W8,1,121,8,0.5651,0.7222,108,4,0.375,2.6654,False,False,False
+defect_empty_or_hole,3a SongEval memorability,se_memorability_Z,Z,1,121,8,0.6229,0.5556,108,4,0.125,2.7003,False,False,False
+defect_empty_or_hole,3a SongEval musicality,se_musicality_E,E,1,121,8,0.4928,0.713,108,4,0.25,3.0167,False,False,False
+defect_empty_or_hole,3a SongEval musicality,se_musicality_W8,W8,1,121,8,0.5496,0.6852,108,4,0.25,2.6515,False,False,False
+defect_empty_or_hole,3a SongEval musicality,se_musicality_Z,Z,1,121,8,0.6333,0.5648,108,4,0.125,2.6897,False,False,False
+defect_empty_or_hole,3a SongEval naturalness,se_naturalness_E,E,1,121,8,0.5403,0.7037,108,4,0.25,3.0082,False,False,False
+defect_empty_or_hole,3a SongEval naturalness,se_naturalness_W8,W8,1,121,8,0.5165,0.6481,108,4,0.25,2.5631,False,False,False
+defect_empty_or_hole,3a SongEval naturalness,se_naturalness_Z,Z,1,121,8,0.687,0.6481,108,4,0.25,2.5989,False,False,False
+defect_empty_or_hole,7b Tempo stability (CV),tempo_cv_E,E,-1,121,55,0.7319,0.754,947,7,0.1636,0.0532,True,False,False
+defect_empty_or_hole,7b Tempo stability (CV),tempo_cv_W8,W8,-1,121,55,0.4846,0.4789,947,7,0.0182,0.0486,True,False,False
+defect_empty_or_hole,7b Tempo stability (CV),tempo_cv_Z,Z,-1,121,55,0.5252,0.5755,947,7,0.0182,0.0674,True,False,False
+defect_empty_or_hole,8b Timbre slope,timbre_slope_E,E,-1,121,55,0.5377,0.4863,947,7,0.0727,70.6313,True,False,False
+defect_empty_or_hole,8b Timbre slope,timbre_slope_W8,W8,-1,121,55,0.4762,0.5174,947,7,0.1091,66.3975,True,False,False
+defect_empty_or_hole,8b Timbre slope,timbre_slope_Z,Z,-1,121,55,0.5651,0.5681,947,7,0.1636,59.5355,True,False,False
+defect_empty_or_hole,4 TuneJury,tunejury_E,E,1,121,8,0.5372,0.5741,108,4,0.25,1.0185,False,False,False
+defect_empty_or_hole,4 TuneJury,tunejury_W8,W8,1,121,8,0.5465,0.7407,108,4,0.25,-0.4096,False,False,False
+defect_empty_or_hole,4 TuneJury,tunejury_Z,Z,1,121,8,0.6012,0.713,108,4,0.125,0.7342,False,False,False
+defect_invented_voice,2 Audiobox CE (enjoyment),ab_CE_E,E,1,127,3,0.5171,0.931,29,3,0.0,7.197,False,False,False
+defect_invented_voice,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,127,3,0.6299,0.9655,29,3,0.0,7.1212,False,False,False
+defect_invented_voice,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,127,3,0.7192,0.931,29,3,0.0,7.2185,False,False,False
+defect_invented_voice,2 Audiobox CU (usefulness),ab_CU_E,E,1,127,3,0.685,0.8966,29,3,0.3333,7.5613,False,False,False
+defect_invented_voice,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,127,3,0.8136,0.931,29,3,0.0,7.5904,False,False,False
+defect_invented_voice,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,127,3,0.832,0.9655,29,3,0.6667,7.647,False,False,False
+defect_invented_voice,2 Audiobox PC (complexity),ab_PC_E,E,1,127,3,0.3018,0.069,29,3,0.0,6.2316,False,False,False
+defect_invented_voice,2 Audiobox PC (complexity),ab_PC_W8,W8,1,127,3,0.231,0.0345,29,3,0.0,6.2329,False,False,False
+defect_invented_voice,2 Audiobox PC (complexity),ab_PC_Z,Z,1,127,3,0.0735,0.0,29,3,0.0,5.7595,False,False,False
+defect_invented_voice,2 Audiobox PQ (production quality),ab_PQ_E,E,1,127,3,0.5197,0.8276,29,3,0.0,7.6588,False,False,False
+defect_invented_voice,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,127,3,0.5801,0.8276,29,3,0.0,7.6697,False,False,False
+defect_invented_voice,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,127,3,0.6325,0.7241,29,3,0.0,7.6621,False,False,False
+defect_invented_voice,8d Dip,dip_E,E,-1,127,3,0.8189,0.569,29,3,0.3333,0.25,False,False,False
+defect_invented_voice,8d Dip,dip_W8,W8,-1,127,3,0.6562,0.3448,29,3,0.3333,0.2,False,False,False
+defect_invented_voice,8d Dip,dip_Z,Z,-1,127,3,0.378,0.1552,29,3,0.0,0.175,False,False,False
+defect_invented_voice,1e FAD MERT,fad_mert_E,E,-1,127,3,0.3491,0.1379,29,3,0.0,42.2973,False,False,False
+defect_invented_voice,1e FAD MERT,fad_mert_W8,W8,-1,127,3,0.3333,0.2414,29,3,0.0,79.4235,False,False,False
+defect_invented_voice,1e FAD MERT,fad_mert_Z,Z,-1,127,3,0.6562,0.3793,29,3,0.0,63.912,False,False,False
+defect_invented_voice,8e Key (circle of fifths),fifths_E,E,-1,127,3,0.5735,0.4828,29,3,0.3333,3.0,False,False,False
+defect_invented_voice,8e Key (circle of fifths),fifths_W8,W8,-1,127,3,0.7349,0.6379,29,3,0.0,4.0,False,False,False
+defect_invented_voice,8e Key (circle of fifths),fifths_Z,Z,-1,127,3,0.563,0.4138,29,3,0.3333,3.0,False,False,False
+defect_invented_voice,Gate: drop-out (s),gate_dip_s,Z,-1,127,3,0.3753,0.1552,29,3,0.0,0.175,False,False,False
+defect_invented_voice,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,127,3,0.5499,0.7931,29,3,0.0,2.2,False,False,False
+defect_invented_voice,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,127,3,0.2677,0.069,29,3,0.0,6.34,False,False,False
+defect_invented_voice,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,127,3,0.9213,0.931,29,3,0.6667,-16.3,False,False,True
+defect_invented_voice,Gate: voice in the zone (s),gate_voice_s,Z,-1,127,3,0.7861,0.9483,29,3,0.6667,0.0,False,False,True
+defect_invented_voice,Full-system gates: number of refusals,gates_failures,Z,-1,127,3,0.6273,0.9138,29,3,0.3333,1.0,False,False,False
+defect_invented_voice,Full-system gates: passes all three,gates_pass,Z,1,127,3,0.5617,0.7586,29,3,0.0,0.0,False,False,False
+defect_invented_voice,6b Harmonicity,harmonicity_E,E,1,127,3,0.5984,0.3103,29,3,0.0,0.3446,False,False,False
+defect_invented_voice,6b Harmonicity,harmonicity_W8,W8,1,127,3,0.4934,0.3793,29,3,0.0,0.3075,False,False,False
+defect_invented_voice,6b Harmonicity,harmonicity_WA,WA,1,127,3,0.5669,0.3103,29,3,0.0,0.3392,False,False,False
+defect_invented_voice,6b Harmonicity,harmonicity_Z,Z,1,127,3,0.5486,0.4138,29,3,0.0,0.292,False,False,False
+defect_invented_voice,1d KAD MERT,kad_mert_E,E,-1,127,3,0.2966,0.069,29,3,0.0,35.7455,False,False,False
+defect_invented_voice,1d KAD MERT,kad_mert_W8,W8,-1,127,3,0.3307,0.3103,29,3,0.0,74.1823,False,False,False
+defect_invented_voice,1d KAD MERT,kad_mert_Z,Z,-1,127,3,0.3675,0.0345,29,3,0.0,60.6266,False,False,False
+defect_invented_voice,8c Level jump,level_jump_E,E,-1,127,3,0.2848,0.0517,29,3,0.0,16.6433,False,False,False
+defect_invented_voice,8c Level jump,level_jump_W8,W8,-1,127,3,0.4462,0.4828,29,3,0.0,15.3547,False,False,False
+defect_invented_voice,8c Level jump,level_jump_Z,Z,-1,127,3,0.4514,0.7931,29,3,0.0,12.6457,False,False,False
+defect_invented_voice,7a Phase error at the arrival,phase_at_arrival,arrival,-1,127,3,0.5,0.6379,29,3,0.0,0.4213,False,False,False
+defect_invented_voice,6a Roughness,roughness_E,E,-1,127,3,0.7139,0.9655,29,3,0.3333,0.4979,False,False,False
+defect_invented_voice,6a Roughness,roughness_W8,W8,-1,127,3,0.6562,0.9655,29,3,0.3333,0.4978,False,False,False
+defect_invented_voice,6a Roughness,roughness_WA,WA,-1,127,3,0.7454,0.6552,29,3,0.0,0.4985,False,False,False
+defect_invented_voice,6a Roughness,roughness_Z,Z,-1,127,3,0.8688,0.8621,29,3,0.3333,0.4976,False,False,False
+defect_invented_voice,7b Tempo stability (CV),tempo_cv_E,E,-1,127,3,0.5696,0.069,29,3,0.0,0.0534,False,False,False
+defect_invented_voice,7b Tempo stability (CV),tempo_cv_W8,W8,-1,127,3,0.6877,0.7586,29,3,0.0,0.0486,False,False,False
+defect_invented_voice,7b Tempo stability (CV),tempo_cv_Z,Z,-1,127,3,0.5748,0.8621,29,3,0.0,0.0699,False,False,False
+defect_invented_voice,8b Timbre slope,timbre_slope_E,E,-1,127,3,0.2257,0.0345,29,3,0.0,70.6313,False,False,False
+defect_invented_voice,8b Timbre slope,timbre_slope_W8,W8,-1,127,3,0.273,0.4138,29,3,0.0,68.8961,False,False,False
+defect_invented_voice,8b Timbre slope,timbre_slope_Z,Z,-1,127,3,0.1601,0.4483,29,3,0.0,59.892,False,False,False

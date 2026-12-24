@@ -1,0 +1,30 @@
+measure,what,case,score,matched_words_or_windows
+words,positive control (voice against mix),song28,522.0,299
+words,positive control (voice against mix),song29,780.0,432
+words,positive control (voice against mix),song30,338.0,198
+words,negative control (two different songs),song28 in song29,6.0,3
+words,negative control (two different songs),song28 in song30,5.0,3
+words,negative control (two different songs),song29 in song28,6.0,3
+words,negative control (two different songs),song29 in song30,8.0,4
+words,negative control (two different songs),song30 in song28,5.0,3
+words,negative control (two different songs),song30 in song29,8.0,4
+words,"negative control (shuffled words), highest of 20",song28 in song28 shuffled,10.0,
+words,"negative control (shuffled words), highest of 20",song28 in song29 shuffled,5.0,
+words,"negative control (shuffled words), highest of 20",song28 in song30 shuffled,5.0,
+words,"negative control (shuffled words), highest of 20",song29 in song28 shuffled,6.0,
+words,"negative control (shuffled words), highest of 20",song29 in song29 shuffled,14.0,
+words,"negative control (shuffled words), highest of 20",song29 in song30 shuffled,9.0,
+words,"negative control (shuffled words), highest of 20",song30 in song28 shuffled,6.0,
+words,"negative control (shuffled words), highest of 20",song30 in song29 shuffled,9.0,
+words,"negative control (shuffled words), highest of 20",song30 in song30 shuffled,34.0,
+words,threshold: which song,,11.0,
+words,threshold: which place of the song,song28,12.0,
+words,threshold: which place of the song,song29,16.0,
+words,threshold: which place of the song,song30,36.0,
+accompaniment,"negative control (a record searched in another), highest",song28 searched in song29,0.491,59
+accompaniment,"negative control (a record searched in another), highest",song28 searched in song30,0.44,59
+accompaniment,"negative control (a record searched in another), highest",song29 searched in song28,0.516,57
+accompaniment,"negative control (a record searched in another), highest",song29 searched in song30,0.353,57
+accompaniment,"negative control (a record searched in another), highest",song30 searched in song28,0.431,45
+accompaniment,"negative control (a record searched in another), highest",song30 searched in song29,0.341,45
+accompaniment,threshold: which song (99th percentile of the negatives),,0.487,

@@ -1,0 +1,297 @@
+{
+ "records": {
+  "song18-song20": {
+   "F": [
+    {
+     "seed": 2081111,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s1/final_lora/song18-song20_sk0_s2081111.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.95,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.12,
+     "entry_jump_db": 0.1,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 8.260334014892578
+    },
+    {
+     "seed": 2081112,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s1/final_lora/song18-song20_sk0_s2081112.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.95,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.12,
+     "entry_jump_db": 0.1,
+     "duplicate_of": "song18-song20_sk0_s2081111",
+     "k": 1,
+     "pq_zone": 8.383145332336426
+    },
+    {
+     "seed": 2081113,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s1/final_lora/song18-song20_sk0_s2081113.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.95,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.12,
+     "entry_jump_db": 0.1,
+     "duplicate_of": "song18-song20_sk0_s2081111",
+     "k": 1,
+     "pq_zone": 8.30917739868164
+    },
+    {
+     "seed": 2081121,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s2/final_lora/song18-song20_sk0_s2081121.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.98,
+     "passes": false,
+     "failed": [
+      "drop to zero of 0.20 s (−20 dB under A)"
+     ],
+     "hole_s": 0.2,
+     "entry_jump_db": 0,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 8.276320457458496
+    },
+    {
+     "seed": 2081122,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s2/final_lora/song18-song20_sk0_s2081122.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.98,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.12,
+     "entry_jump_db": 0.1,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 8.342507362365723
+    },
+    {
+     "seed": 2081123,
+     "file": "work/newpairs/pairs/song18-song20/06_full_system/s2/final_lora/song18-song20_sk0_s2081123.flac",
+     "zone_start_s": 14.0,
+     "zone_end_s": 47.98,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.12,
+     "entry_jump_db": 0.3,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 8.301276206970215
+    }
+   ],
+   "P": [
+    {
+     "seed": 2085111,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s1/final_lora/s2085111.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -6.1 dB against -0.0 dB in the song (gap > 3.0 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 2.11,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 8.375003814697266
+    },
+    {
+     "seed": 2085112,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s1/final_lora/s2085112.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.1,
+     "entry_jump_db": 2.18,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 8.098167419433594
+    },
+    {
+     "seed": 2085113,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s1/final_lora/s2085113.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": false,
+     "failed": [
+      "splice exit_of_a: step +3.1 dB against +6.5 dB in the song (gap > 3.0 dB)",
+      "splice arrival_in_b: step -7.0 dB against -0.0 dB in the song (gap > 3.0 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 3.4,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 8.240732192993164
+    },
+    {
+     "seed": 2085121,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s2/final_lora/s2085121.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -6.5 dB against -0.0 dB in the song (gap > 3.0 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 0.13,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 7.95568323135376
+    },
+    {
+     "seed": 2085122,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s2/final_lora/s2085122.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": true,
+     "failed": [],
+     "hole_s": 0.1,
+     "entry_jump_db": 1.03,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 7.869163513183594
+    },
+    {
+     "seed": 2085123,
+     "file": "work/newpairs/pairs/song18-song20/05_pair_model/s2/final_lora/s2085123.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -5.3 dB against -0.0 dB in the song (gap > 3.0 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 0.81,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 8.034109115600586
+    }
+   ],
+   "G": [
+    {
+     "seed": 2084111,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s1/final_pre/s2084111.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -9.1 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (8.0 s at ≥ -15 dB under the mix, peak -2.7 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 0.51,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 7.559573173522949
+    },
+    {
+     "seed": 2084112,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s1/final_pre/s2084112.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -8.4 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (14.0 s at ≥ -15 dB under the mix, peak -0.3 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 1.17,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 7.6598310470581055
+    },
+    {
+     "seed": 2084113,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s1/final_pre/s2084113.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.954898,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -6.6 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (2.5 s at ≥ -15 dB under the mix, peak -0.5 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 1.1,
+     "duplicate_of": null,
+     "k": 1,
+     "pq_zone": 7.690324783325195
+    },
+    {
+     "seed": 2084121,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s2/final_pre/s2084121.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -5.4 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (3.5 s at ≥ -15 dB under the mix, peak -0.5 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 0.35,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 7.784436225891113
+    },
+    {
+     "seed": 2084122,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s2/final_pre/s2084122.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -8.3 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (14.0 s at ≥ -15 dB under the mix, peak -0.6 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 0.32,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 7.638124465942383
+    },
+    {
+     "seed": 2084123,
+     "file": "work/newpairs/pairs/song18-song20/03_pretrained/s2/final_pre/s2084123.wav",
+     "zone_start_s": 16.0,
+     "zone_end_s": 49.980907,
+     "passes": false,
+     "failed": [
+      "splice arrival_in_b: step -9.5 dB against -0.0 dB in the song (gap > 3.0 dB)",
+      "generated voice in the zone (4.0 s at ≥ -15 dB under the mix, peak -0.9 dB)"
+     ],
+     "hole_s": 0.1,
+     "entry_jump_db": 1.01,
+     "duplicate_of": null,
+     "k": 2,
+     "pq_zone": 7.824479579925537
+    }
+   ]
+  }
+ },
+ "duplicates": {
+  "P/song18-song20_s1": {
+   "2085111": null,
+   "2085112": null,
+   "2085113": null
+  },
+  "P/song18-song20_s2": {
+   "2085121": null,
+   "2085122": null,
+   "2085123": null
+  },
+  "G/song18-song20_s1": {
+   "2084111": null,
+   "2084112": null,
+   "2084113": null
+  },
+  "G/song18-song20_s2": {
+   "2084121": null,
+   "2084122": null,
+   "2084123": null
+  }
+ }
+}

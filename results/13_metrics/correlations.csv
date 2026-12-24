@@ -1,0 +1,90 @@
+measure,key,window,expected_direction,source,rho_all,p_all,n_all,rho_pair,p_pair,n_pair,rho_blind,p_blind,n_blind,oriented_all,oriented_pair,oriented_blind,S,P,X,G,control_order,verdict
+"1a CLAP, distance to the reference",clap_dist_E,E,-1,clap_tunejury,0.0871,0.3888,100,-0.0985,0.3473,93,0.2777,0.3822,12,-0.0871,0.0985,-0.2777,0.4788,0.4911,0.4522,0.4454,False,not useful
+"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,clap_tunejury,0.06,0.5531,100,-0.1547,0.1386,93,-0.0457,0.8879,12,-0.06,0.1547,0.0457,0.6085,0.623,0.6215,0.6234,False,not useful
+"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,clap_tunejury,-0.0731,0.4701,100,-0.2274,0.0284,93,0.225,0.4821,12,0.0731,0.2274,-0.225,0.5751,0.5795,0.4923,0.4887,False,not useful
+1b KAD CLAP,kad_clap_E,E,-1,clap_tunejury,0.006,0.9529,100,-0.1464,0.1613,93,0.232,0.4681,12,-0.006,0.1464,-0.232,315.5438,334.0018,342.5992,306.8279,False,not useful
+1b KAD CLAP,kad_clap_W8,W8,-1,clap_tunejury,0.0655,0.5171,100,-0.1593,0.1272,93,-0.0105,0.9741,12,-0.0655,0.1593,0.0105,612.4186,622.0855,624.3923,622.5577,True,not useful
+1b KAD CLAP,kad_clap_Z,Z,-1,clap_tunejury,-0.2705,0.0065,100,-0.3796,0.0002,93,0.362,0.2475,12,0.2705,0.3796,-0.362,455.8215,472.9318,449.8067,368.8062,False,not useful
+"1c CLAP, zone against A",clap_AZ,—,1,clap_tunejury,-0.1818,0.0702,100,-0.0653,0.5341,93,0.0492,0.8793,12,-0.1818,-0.0653,0.0492,0.6741,0.5621,0.3898,0.7013,False,not useful
+"1c CLAP, zone against B",clap_ZB,—,1,clap_tunejury,0.0061,0.9522,100,0.1233,0.2389,93,-0.3199,0.3108,12,0.0061,0.1233,-0.3199,0.4798,0.5914,0.9059,0.6097,False,not useful
+1d KAD MERT,kad_mert_E,E,-1,mert,-0.1034,0.3059,100,0.0484,0.6451,93,0.3831,0.2189,12,0.1034,-0.0484,-0.3831,12.3959,10.976,11.4046,9.185,False,not useful
+1d KAD MERT,kad_mert_W8,W8,-1,mert,-0.1497,0.137,100,-0.0207,0.8441,93,0.0879,0.786,12,0.1497,0.0207,-0.0879,28.855,26.1471,30.0879,27.0615,False,not useful
+1d KAD MERT,kad_mert_Z,Z,-1,mert,-0.0554,0.5842,100,0.0421,0.6887,93,0.5659,0.0551,12,0.0554,-0.0421,-0.5659,20.1604,16.6958,15.7003,11.0534,False,reversed (blind)
+1e FAD MERT,fad_mert_E,E,-1,mert,-0.1722,0.0866,100,-0.0951,0.3643,93,0.5132,0.0879,12,0.1722,0.0951,-0.5132,26.0635,23.9318,23.8616,21.4361,False,reversed (blind)
+1e FAD MERT,fad_mert_W8,W8,-1,mert,-0.0656,0.5164,100,-0.0666,0.526,93,0.1933,0.5472,12,0.0656,0.0666,-0.1933,57.7319,54.0782,53.7383,53.5099,False,not useful
+1e FAD MERT,fad_mert_Z,Z,-1,mert,-0.1452,0.1495,100,-0.1218,0.2446,93,0.6081,0.0359,12,0.1452,0.1218,-0.6081,37.4419,33.5948,30.9266,26.2567,False,reversed (blind)
+2 Audiobox CE (enjoyment),ab_CE_E,E,1,audiobox,0.1756,0.0806,100,0.3681,0.0003,93,0.4675,0.1254,12,0.1756,0.3681,0.4675,7.5193,7.525,7.4127,7.3338,False,not useful
+2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,audiobox,-0.0002,0.9987,100,0.0983,0.3483,93,-0.1828,0.5696,12,-0.0002,0.0983,-0.1828,7.317,7.4138,7.5593,7.2056,False,not useful
+2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,audiobox,0.1978,0.0486,100,0.3391,0.0009,93,0.5132,0.0879,12,0.1978,0.3391,0.5132,7.6187,7.5815,7.429,7.1223,True,not useful
+2 Audiobox CU (usefulness),ab_CU_E,E,1,audiobox,0.2386,0.0168,100,0.1619,0.1211,93,0.3866,0.2144,12,0.2386,0.1619,0.3866,7.7873,7.7897,7.644,7.5491,False,not useful
+2 Audiobox CU (usefulness),ab_CU_W8,W8,1,audiobox,0.0884,0.3815,100,0.1062,0.311,93,0.0738,0.8197,12,0.0884,0.1062,0.0738,7.8177,7.7019,7.8606,7.5523,False,not useful
+2 Audiobox CU (usefulness),ab_CU_Z,Z,1,audiobox,0.2986,0.0026,100,0.3337,0.0011,93,0.5905,0.0432,12,0.2986,0.3337,0.5905,7.9662,7.95,7.7128,7.4941,True,not useful
+2 Audiobox PC (complexity),ab_PC_E,E,1,audiobox,-0.3368,0.0006,100,-0.3573,0.0004,93,-0.6468,0.023,12,-0.3368,-0.3573,-0.6468,6.4774,6.5568,6.9937,6.8409,False,reversed (blind)
+2 Audiobox PC (complexity),ab_PC_W8,W8,1,audiobox,-0.0844,0.404,100,0.1695,0.1044,93,-0.1301,0.6871,12,-0.0844,0.1695,-0.1301,6.8582,6.9312,6.8288,6.885,False,not useful
+2 Audiobox PC (complexity),ab_PC_Z,Z,1,audiobox,-0.1771,0.078,100,-0.1696,0.1042,93,-0.6538,0.0211,12,-0.1771,-0.1696,-0.6538,6.0993,6.2158,7.0048,6.6382,False,reversed (blind)
+2 Audiobox PQ (production quality),ab_PQ_E,E,1,audiobox,0.2445,0.0142,100,0.3008,0.0034,93,0.3761,0.2282,12,0.2445,0.3008,0.3761,7.941,7.9538,7.9459,7.7562,False,not useful
+2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,audiobox,0.0113,0.9113,100,0.1238,0.2371,93,-0.2566,0.4208,12,0.0113,0.1238,-0.2566,7.9946,7.8832,8.1534,7.629,False,not useful
+2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,audiobox,0.3366,0.0006,100,0.407,0.0001,93,0.4745,0.1191,12,0.3366,0.407,0.4745,8.0192,8.0281,7.9889,7.65,False,lead
+3a SongEval coherence,se_coherence_E,E,1,songeval,0.1335,0.1853,100,-0.0389,0.7114,93,0.1652,0.6079,12,0.1335,-0.0389,0.1652,3.9464,3.9122,4.0368,3.792,False,not useful
+3a SongEval coherence,se_coherence_W8,W8,1,songeval,-0.0036,0.9714,100,-0.0158,0.8804,93,-0.2777,0.3822,12,-0.0036,-0.0158,-0.2777,3.3229,3.2737,3.7062,3.3191,False,not useful
+3a SongEval coherence,se_coherence_Z,Z,1,songeval,0.068,0.5013,100,-0.0684,0.515,93,-0.1968,0.5398,12,0.068,-0.0684,-0.1968,3.4463,3.2383,3.7964,3.5153,False,not useful
+3a SongEval musicality,se_musicality_E,E,1,songeval,0.1497,0.1371,100,-0.0812,0.4392,93,0.0246,0.9395,12,0.1497,-0.0812,0.0246,3.6752,3.6589,3.7903,3.5471,False,not useful
+3a SongEval musicality,se_musicality_W8,W8,1,songeval,0.0728,0.4714,100,0.0077,0.9417,93,-0.1898,0.5546,12,0.0728,0.0077,-0.1898,3.3178,3.2592,3.6603,3.3038,False,not useful
+3a SongEval musicality,se_musicality_Z,Z,1,songeval,0.0246,0.8083,100,-0.1279,0.2216,93,-0.3163,0.3164,12,0.0246,-0.1279,-0.3163,3.1724,3.054,3.5775,3.241,False,not useful
+3a SongEval memorability,se_memorability_E,E,1,songeval,0.1972,0.0492,100,-0.0457,0.6638,93,0.0,1.0,12,0.1972,-0.0457,0.0,3.8383,3.7402,3.9408,3.6733,False,not useful
+3a SongEval memorability,se_memorability_W8,W8,1,songeval,0.1202,0.2335,100,0.0558,0.5955,93,-0.0527,0.8707,12,0.1202,0.0558,-0.0527,3.3777,3.4035,3.572,3.3146,False,not useful
+3a SongEval memorability,se_memorability_Z,Z,1,songeval,-0.0278,0.7833,100,-0.1015,0.3332,93,-0.232,0.4681,12,-0.0278,-0.1015,-0.232,3.1781,2.9273,3.7695,3.2943,False,not useful
+3a SongEval clarity,se_clarity_E,E,1,songeval,0.1377,0.1718,100,-0.0899,0.3917,93,0.0246,0.9395,12,0.1377,-0.0899,0.0246,3.603,3.5795,3.7817,3.513,False,not useful
+3a SongEval clarity,se_clarity_W8,W8,1,songeval,0.0549,0.5878,100,0.021,0.8419,93,-0.2882,0.3636,12,0.0549,0.021,-0.2882,3.1673,3.2648,3.5644,3.2283,False,not useful
+3a SongEval clarity,se_clarity_Z,Z,1,songeval,0.0468,0.644,100,-0.1365,0.1921,93,-0.2742,0.3885,12,0.0468,-0.1365,-0.2742,2.9832,2.815,3.5564,3.2101,False,not useful
+3a SongEval naturalness,se_naturalness_E,E,1,songeval,0.2339,0.0192,100,-0.0749,0.4753,93,-0.1019,0.7526,12,0.2339,-0.0749,-0.1019,3.702,3.6847,3.83,3.6138,False,not useful
+3a SongEval naturalness,se_naturalness_W8,W8,1,songeval,0.0576,0.569,100,-0.0283,0.7877,93,-0.2882,0.3636,12,0.0576,-0.0283,-0.2882,3.1744,3.2045,3.4436,3.2427,False,not useful
+3a SongEval naturalness,se_naturalness_Z,Z,1,songeval,0.03,0.7669,100,-0.1217,0.2452,93,-0.2425,0.4475,12,0.03,-0.1217,-0.2425,3.0149,3.0288,3.6376,3.2754,False,not useful
+3b MuQ-Eval,muqeval_MI_E,E,1,muqeval,0.1654,0.1,100,-0.116,0.2683,93,0.123,0.7033,12,0.1654,-0.116,0.123,4.2914,4.2207,4.4259,4.1471,False,not useful
+3b MuQ-Eval,muqeval_MI_W8,W8,1,muqeval,0.1678,0.0951,100,0.065,0.5357,93,-0.4534,0.1387,12,0.1678,0.065,-0.4534,3.813,3.8735,4.4816,3.7272,False,reversed (blind)
+3b MuQ-Eval,muqeval_MI_Z,Z,1,muqeval,0.3493,0.0004,100,0.1657,0.1125,93,0.1687,0.6002,12,0.3493,0.1657,0.1687,4.2828,4.1147,4.3327,4.0204,False,not useful
+4 TuneJury,tunejury_E,E,1,clap_tunejury,0.0276,0.7853,100,0.1412,0.177,93,-0.0422,0.8964,12,0.0276,0.1412,-0.0422,1.8132,1.7028,2.1139,1.0521,False,not useful
+4 TuneJury,tunejury_W8,W8,1,clap_tunejury,-0.2183,0.0291,100,-0.0454,0.6658,93,-0.3234,0.3052,12,-0.2183,-0.0454,-0.3234,0.0239,0.105,1.4229,0.0177,False,not useful
+4 TuneJury,tunejury_Z,Z,1,clap_tunejury,0.1387,0.1686,100,0.3465,0.0007,93,-0.0141,0.9654,12,0.1387,0.3465,-0.0141,1.4984,1.4431,2.0694,0.9704,False,not useful
+"5a COCOLA, before against start",cocola_before_W8,W8,1,cocola,0.2457,0.0138,100,0.0632,0.547,93,-0.0879,0.786,12,0.2457,0.0632,-0.0879,66.3692,69.3188,68.5871,66.0879,False,not useful
+"5a COCOLA, before against start",cocola_before_Z,Z,1,cocola,0.2016,0.0443,100,-0.0622,0.5538,93,0.1265,0.6951,12,0.2016,-0.0622,0.1265,66.2367,65.49,67.8918,65.828,False,not useful
+"5b COCOLA, end against after",cocola_after_W8,W8,1,cocola,0.2727,0.0061,100,0.1271,0.2247,93,0.1054,0.7443,12,0.2727,0.1271,0.1054,70.7914,71.2696,70.1688,70.4198,False,not useful
+"5b COCOLA, end against after",cocola_after_Z,Z,1,cocola,0.1801,0.073,100,0.0941,0.3696,93,0.1476,0.647,12,0.1801,0.0941,0.1476,65.8623,68.0567,68.9788,65.4124,False,not useful
+"5c COCOLA, drums against the rest",cocola_drums_E,E,1,cocola,-0.0132,0.896,100,0.0056,0.9573,93,0.1054,0.7443,12,-0.0132,0.0056,0.1054,57.7603,59.5283,59.0339,58.4414,False,not useful
+"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,cocola,-0.0964,0.3502,96,0.0245,0.8187,90,0.0914,0.7776,12,-0.0964,0.0245,0.0914,55.7513,59.8679,59.2223,55.2376,False,not useful
+"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,cocola,0.0518,0.614,97,0.0518,0.6276,90,0.1476,0.647,12,0.0518,0.0518,0.1476,59.096,60.6223,59.601,59.1963,False,not useful
+"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,cocola,-0.0099,0.9227,99,0.1495,0.1525,93,-0.1301,0.6871,12,-0.0099,0.1495,-0.1301,52.7221,53.1248,54.4812,53.4369,False,not useful
+"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,cocola,-0.2172,0.0669,72,-0.1455,0.2364,68,-0.7078,0.0148,11,-0.2172,-0.1455,-0.7078,49.4703,51.8243,58.7509,52.8117,False,reversed (blind)
+"5c COCOLA, vocals against the rest",cocola_vocals_Z,Z,1,cocola,0.0244,0.921,19,0.2597,0.3141,17,-0.018,0.9694,7,0.0244,0.2597,-0.018,,49.981,54.4963,54.2636,False,not useful
+6a Roughness,roughness_E,E,-1,locales,-0.1636,0.1038,100,-0.1691,0.1051,93,-0.471,0.1222,12,0.1636,0.1691,0.471,0.495,0.4967,0.497,0.4966,False,not useful
+6a Roughness,roughness_W8,W8,-1,locales,0.0986,0.329,100,0.0382,0.7159,93,0.0351,0.9136,12,-0.0986,-0.0382,-0.0351,0.4967,0.4974,0.497,0.497,False,not useful
+6a Roughness,roughness_WA,WA,-1,locales,-0.1622,0.107,100,-0.0325,0.7569,93,-0.2355,0.4612,12,0.1622,0.0325,0.2355,0.4973,0.497,0.4979,0.4969,False,not useful
+6a Roughness,roughness_Z,Z,-1,locales,-0.1982,0.0481,100,-0.2297,0.0268,93,-0.6292,0.0284,12,0.1982,0.2297,0.6292,0.4941,0.4969,0.4974,0.4968,False,not useful
+6b Harmonicity,harmonicity_E,E,1,locales,0.0254,0.8021,100,-0.1869,0.0729,93,0.1968,0.5398,12,0.0254,-0.1869,0.1968,0.4416,0.4291,0.42,0.4738,False,not useful
+6b Harmonicity,harmonicity_W8,W8,1,locales,0.1435,0.1543,100,-0.0494,0.6382,93,0.5202,0.0829,12,0.1435,-0.0494,0.5202,0.4713,0.4809,0.3429,0.4786,False,not useful
+6b Harmonicity,harmonicity_WA,WA,1,locales,-0.1622,0.1068,100,-0.1514,0.1474,93,-0.2214,0.4891,12,-0.1622,-0.1514,-0.2214,0.4657,0.4591,0.4912,0.4925,False,not useful
+6b Harmonicity,harmonicity_Z,Z,1,locales,-0.0789,0.4351,100,-0.1895,0.0689,93,0.0035,0.9913,12,-0.0789,-0.1895,0.0035,0.4189,0.399,0.4215,0.4766,False,not useful
+7a Phase error at the arrival,phase_at_arrival,—,-1,locales,-0.0772,0.4454,100,-0.0927,0.3769,93,-0.0195,0.952,12,0.0772,0.0927,0.0195,0.1427,0.1804,0.2065,0.1326,False,not useful
+7b Tempo stability (CV),tempo_cv_E,E,-1,locales,-0.1628,0.1056,100,-0.151,0.1486,93,-0.1898,0.5546,12,0.1628,0.151,0.1898,0.0282,0.0312,0.0284,0.0329,False,not useful
+7b Tempo stability (CV),tempo_cv_W8,W8,-1,locales,0.0811,0.4223,100,-0.0572,0.5859,93,-0.1338,0.6785,12,-0.0811,0.0572,0.1338,0.0269,0.0546,0.0428,0.0479,False,not useful
+7b Tempo stability (CV),tempo_cv_Z,Z,-1,locales,0.066,0.5144,100,0.0337,0.7487,93,-0.1687,0.6002,12,-0.066,-0.0337,0.1687,0.0407,0.0278,0.0424,0.0404,False,not useful
+8a The precedence judge,J_arrival,arrival,1,juge,0.3201,0.0012,100,0.3312,0.0012,93,0.0633,0.8451,12,0.3201,0.3312,0.0633,38.3435,30.0536,36.4947,37.5441,False,not useful
+8a The precedence judge,J_entry,entry,1,juge,-0.1122,0.2664,100,0.0861,0.4117,93,0.1019,0.7526,12,-0.1122,0.0861,0.1019,37.3445,34.3,33.3064,33.3551,True,not useful
+8a The precedence judge,J_inside_mean,Z,1,juge,-0.1031,0.403,68,-0.4111,0.001,61,0.007,0.9827,12,-0.1031,-0.4111,0.007,38.9508,37.8216,39.2156,38.8447,False,reversed (pair)
+8a The precedence judge,J_inside_min,Z,1,juge,-0.0663,0.5913,68,-0.368,0.0035,61,-0.116,0.7196,12,-0.0663,-0.368,-0.116,29.189,27.0986,32.2875,28.0534,False,not useful
+8a The precedence judge,J_mean_E,E,1,juge,0.1503,0.1356,100,0.1481,0.1565,93,0.1406,0.663,12,0.1503,0.1481,0.1406,39.4503,38.1449,37.813,39.081,False,not useful
+8a The precedence judge,J_mean_W8,W8,1,juge,0.3297,0.0008,100,0.2947,0.0041,93,-0.0598,0.8536,12,0.3297,0.2947,-0.0598,40.8721,40.5909,38.212,43.4387,False,not useful
+8a The precedence judge,J_min_E,E,1,juge,0.1434,0.1546,100,0.2757,0.0075,93,-0.1722,0.5925,12,0.1434,0.2757,-0.1722,23.0555,26.0555,23.7796,24.9794,False,not useful
+8a The precedence judge,J_min_W8,W8,1,juge,0.2134,0.033,100,0.2119,0.0414,93,-0.0633,0.8451,12,0.2134,0.2119,-0.0633,32.834,35.0142,33.492,37.5082,False,not useful
+8b Timbre slope,timbre_slope_E,E,-1,locales,-0.1776,0.0771,100,-0.2144,0.0391,93,0.007,0.9827,12,0.1776,0.2144,-0.007,46.6242,45.6404,53.7502,45.6184,False,not useful
+8b Timbre slope,timbre_slope_W8,W8,-1,locales,0.0335,0.741,100,-0.0677,0.519,93,0.2285,0.4751,12,-0.0335,0.0677,-0.2285,24.8866,23.5525,22.6415,22.3334,False,not useful
+8b Timbre slope,timbre_slope_Z,Z,-1,locales,-0.0755,0.4553,100,-0.1629,0.1187,93,0.2144,0.5034,12,0.0755,0.1629,-0.2144,30.0798,32.7565,33.8527,30.5313,False,not useful
+8c Level jump,level_jump_E,E,-1,locales,0.0269,0.7908,100,0.0884,0.3992,93,0.2671,0.4013,12,-0.0269,-0.0884,-0.2671,11.0452,10.5023,8.2379,10.6164,False,not useful
+8c Level jump,level_jump_W8,W8,-1,locales,0.1727,0.0858,100,-0.1763,0.091,93,0.3796,0.2236,12,-0.1727,0.1763,-0.3796,6.8016,6.5176,2.41,7.5276,False,not useful
+8c Level jump,level_jump_Z,Z,-1,locales,0.2258,0.0239,100,0.1182,0.2593,93,0.5026,0.0958,12,-0.2258,-0.1182,-0.5026,11.0452,9.5429,6.0022,9.7398,False,reversed (blind)
+8d Dip,dip_E,E,-1,locales,-0.0375,0.7111,100,0.0087,0.9337,93,0.0995,0.7584,12,0.0375,-0.0087,-0.0995,0.125,0.0667,0.075,0.0833,False,not useful
+8d Dip,dip_W8,W8,-1,locales,0.2295,0.0217,100,-0.1317,0.2083,93,0.2638,0.4074,12,-0.2295,0.1317,-0.2638,0.0417,0.025,0.0,0.025,False,not useful
+8d Dip,dip_Z,Z,-1,locales,0.2007,0.0453,100,0.0914,0.3837,93,0.3333,0.2897,12,-0.2007,-0.0914,-0.3333,0.075,0.025,0.0,0.0417,False,not useful
+8e Key (circle of fifths),fifths_E,E,-1,locales,-0.1048,0.2995,100,-0.088,0.4014,93,-0.3084,0.3294,12,0.1048,0.088,0.3084,1.0,1.3333,1.6667,1.3333,False,not useful
+8e Key (circle of fifths),fifths_W8,W8,-1,locales,-0.3524,0.0003,100,-0.2674,0.0096,93,-0.2117,0.5088,12,0.3524,0.2674,0.2117,1.3333,0.0,1.3333,1.3333,False,not useful
+8e Key (circle of fifths),fifths_Z,Z,-1,locales,-0.259,0.0093,100,-0.2967,0.0039,93,-0.4795,0.1147,12,0.259,0.2967,0.4795,0.0,1.3333,1.6667,1.3333,False,not useful

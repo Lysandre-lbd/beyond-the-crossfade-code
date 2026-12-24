@@ -1,0 +1,24 @@
+measure,decoy,pairs,songs,share_percent,ci_low_percent,ci_high_percent,in_report_table_2,note
+Cosine of MERT features,other song,5057,841,97.51,96.98,98.02,yes,
+Cosine of MERT features,"later, same song",2534,841,67.96,65.47,70.53,yes,
+Cosine of MERT features,reversed order,5057,841,50.0,50.0,50.0,yes,50 % by construction (symmetric measure)
+Cosine of MERT features,"reversed order, 0.5 s skipped",5046,841,50.0,50.0,50.0,no,50 % by construction (symmetric measure)
+Cosine of MERT features,"reversed order, 1 s skipped",5046,841,50.0,50.0,50.0,yes,50 % by construction (symmetric measure)
+Timbre distance (MFCC),other song,5057,841,93.69,92.72,94.58,yes,
+Timbre distance (MFCC),"later, same song",2534,841,70.17,67.84,72.72,yes,
+Timbre distance (MFCC),reversed order,5057,841,50.0,50.0,50.0,yes,50 % by construction (symmetric measure)
+Timbre distance (MFCC),"reversed order, 0.5 s skipped",,,50.0,,,no,not computed: a symmetric distance gives 50 % on a reversed order by construction
+Timbre distance (MFCC),"reversed order, 1 s skipped",,,50.0,,,yes,not computed: a symmetric distance gives 50 % on a reversed order by construction
+Symmetric judge (one encoder),other song,5057,841,99.84,99.72,99.94,yes,
+Symmetric judge (one encoder),"later, same song",2534,841,77.62,75.66,79.58,yes,
+Symmetric judge (one encoder),reversed order,5057,841,50.0,50.0,50.0,yes,50 % by construction (symmetric measure)
+Symmetric judge (one encoder),"reversed order, 0.5 s skipped",5046,841,50.0,50.0,50.0,no,50 % by construction (symmetric measure)
+Symmetric judge (one encoder),"reversed order, 1 s skipped",5046,841,50.0,50.0,50.0,yes,50 % by construction (symmetric measure)
+Precedence judge (two encoders),other song,5057,841,99.96,99.9,100.0,yes,
+Precedence judge (two encoders),"later, same song",2534,841,91.32,90.12,92.46,yes,
+Precedence judge (two encoders),reversed order,5057,841,93.18,92.39,93.99,yes,
+Precedence judge (two encoders),"reversed order, 0.5 s skipped",5046,841,75.7,74.16,77.17,no,
+Precedence judge (two encoders),"reversed order, 1 s skipped",5046,841,71.76,70.17,73.33,yes,
+"Precedence judge, whole clip encoded at once (leak, not in Table 2)",other song,5057,841,100.0,100.0,100.0,no,
+"Precedence judge, whole clip encoded at once (leak, not in Table 2)","later, same song",2534,841,98.46,97.95,98.97,no,
+"Precedence judge, whole clip encoded at once (leak, not in Table 2)",reversed order,5057,841,98.56,98.12,98.91,no,

@@ -1,0 +1,41 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Transition listening test</title>
+<style>body{font:15px/1.45 system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 14px;color:#222}h1{font-size:20px}
+.cons{background:#f3f5f8;padding:10px 12px;border-radius:6px}#liste{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0}
+#liste button{padding:8px;border:1px solid #bbb;border-radius:5px;background:#fff;cursor:pointer}#liste button.on{border:2px solid #2a62d0}
+#liste button.fait{background:#e3f4e3}#bar{position:relative;height:18px;background:#e6e6e6;border-radius:4px;cursor:pointer;margin:10px 0}
+#pos{position:absolute;top:0;bottom:0;width:2px;background:#d02a2a}.mk{position:absolute;top:0;bottom:0;width:3px;background:#222}
+#etat{font-weight:600}kbd{border:1px solid #aaa;border-radius:3px;padding:0 4px;font-size:13px}#notes button{width:42px;height:34px;margin-right:4px}
+#notes button.on{background:#2a62d0;color:#fff}table{border-collapse:collapse;margin-top:8px}td{padding:2px 8px 2px 0}</style><main>
+<h1>Transition listening test</h1>
+<p class=cons><b>Each clip goes from one song to another. Rate how good the transition is, from 1 (bad) to 5 (excellent), and press <kbd>M</kbd> at any moment that sounds wrong.</b><br>
+Listen to every clip once, in order, with headphones; then click <b>Export</b> and send the downloaded file (__FICHIER__). About 15 minutes.</p>
+<table><tr><td><kbd>Space</kbd> play / pause</td><td><kbd>1</kbd>–<kbd>5</kbd> rating</td><td><kbd>M</kbd> mark here</td></tr>
+<tr><td><kbd>←</kbd> <kbd>→</kbd> back / forward 2 s</td><td><kbd>N</kbd> next clip</td><td><kbd>U</kbd> undo last mark</td></tr></table>
+<div id=liste></div><div id=etat></div><div id=bar><div id=pos></div></div>
+<div id=notes>Rating: <button onclick=note(1)>1</button><button onclick=note(2)>2</button><button onclick=note(3)>3</button><button onclick=note(4)>4</button><button onclick=note(5)>5</button></div>
+<p id=info></p><p><button onclick=exporte() style='padding:8px 16px'>Export</button> <span id=fin></span></p>
+<audio id=a preload=auto></audio>
+<script>
+const C=__CLIPS__, F='__FICHIER__', K='blindtest_'+F;
+let S=JSON.parse(localStorage.getItem(K)||'{}'); C.forEach(c=>{S[c]=S[c]||{note:null,marks:[],plays:0}});
+let i=0; const a=document.getElementById('a');
+function sauve(){localStorage.setItem(K,JSON.stringify(S))}
+function liste(){document.getElementById('liste').innerHTML=C.map((c,k)=>`<button class='${k==i?'on':''} ${S[c].note?'fait':''}' onclick='va(${k})'>Clip ${k+1}${S[c].note?' ('+S[c].note+')':''}</button>`).join('')}
+function va(k){i=k;a.src='audio/'+C[i]+'.mp3';a.load();liste();maj()}
+function maj(){const c=C[i];document.getElementById('etat').textContent='Clip '+(i+1)+' of '+C.length+(a.paused?' — paused':' — playing');
+document.querySelectorAll('#notes button').forEach((b,k)=>b.classList.toggle('on',S[c].note==k+1));
+const d=a.duration||1;document.getElementById('pos').style.left=(100*a.currentTime/d)+'%';
+document.querySelectorAll('.mk').forEach(e=>e.remove());S[c].marks.forEach(t=>{const e=document.createElement('div');e.className='mk';e.style.left=(100*t/d)+'%';document.getElementById('bar').appendChild(e)});
+document.getElementById('info').textContent='Marks: '+(S[c].marks.map(t=>t.toFixed(1)+' s').join(', ')||'none');
+const n=C.filter(c=>S[c].note).length;document.getElementById('fin').textContent=n+' / '+C.length+' rated'}
+function note(n){S[C[i]].note=n;sauve();liste();maj()}
+function exporte(){let t='clip,rating,marks_s,plays\n';C.forEach(c=>{t+=c+','+(S[c].note||'')+',"'+S[c].marks.map(x=>x.toFixed(2)).join(';')+'",'+S[c].plays+'\n'});
+const x=document.createElement('a');x.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));x.download=F;x.click()}
+a.addEventListener('timeupdate',maj);a.addEventListener('play',()=>{S[C[i]].plays++;sauve();maj()});a.addEventListener('pause',maj);a.addEventListener('loadedmetadata',maj);
+document.getElementById('bar').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*(a.duration||0)};
+document.addEventListener('keydown',e=>{const k=e.key;if(k==' '){e.preventDefault();a.paused?a.play():a.pause()}
+else if(k>='1'&&k<='5')note(+k);else if(k=='m'||k=='M'){S[C[i]].marks.push(a.currentTime);sauve();maj()}
+else if(k=='u'||k=='U'){S[C[i]].marks.pop();sauve();maj()}else if(k=='ArrowLeft')a.currentTime=Math.max(0,a.currentTime-2);
+else if(k=='ArrowRight')a.currentTime+=2;else if(k=='n'||k=='N'){if(i<C.length-1)va(i+1)}});
+va(0);
+</script></main>

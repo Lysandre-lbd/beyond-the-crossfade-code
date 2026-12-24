@@ -1,0 +1,4 @@
+# Everything a step writes goes under work/: audio, stems, models, scratch. It is never shipped.
+work/
+__pycache__/
+.venv/

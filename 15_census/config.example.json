@@ -1,0 +1,21 @@
+{
+ "_comment": "The 12 pairs of the census, in plan order. Model paths are placeholders: trained models are not shipped. final_model is the model used by the full system, pair_model the one used alone (05_pair_model); they differ only for Song 18 -> Song 22 (4,000 and 8,000 steps, the study's convention).",
+ "pairs": [
+  {"key": "song18-song22", "category": "ready (strict)", "styles": "",
+   "final_model": "work/models/song18-song22_step4000.safetensors", "pair_model": "work/models/song18-song22_step8000.safetensors"},
+  {"key": "song24-song27", "category": "ready (broad)", "styles": "",
+   "final_model": "work/models/song24-song27_step2000.safetensors", "pair_model": "work/models/song24-song27_step2000.safetensors"},
+  {"key": "song20-song17", "category": "ready (strict)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song17-song28", "category": "ready (broad)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song28-song20", "category": "ready (broad)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song10-song24", "category": "ready (broad)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song25-song29", "category": "ready (broad)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song16-song04", "category": "ready (broad)", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song03-song02", "category": "hard", "styles": "",
+   "final_model": "work/models/song03-song02_step8000.safetensors", "pair_model": "work/models/song03-song02_step8000.safetensors"},
+  {"key": "song05-song08", "category": "hard", "styles": "",
+   "final_model": "work/models/song05-song08_step8000.safetensors", "pair_model": "work/models/song05-song08_step8000.safetensors"},
+  {"key": "song08-song14", "category": "hard", "styles": "", "final_model": null, "pair_model": null},
+  {"key": "song10-song18", "category": "hard", "styles": "", "final_model": null, "pair_model": null}
+ ]
+}

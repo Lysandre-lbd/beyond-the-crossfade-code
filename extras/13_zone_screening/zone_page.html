@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La musique produite sonne-t-elle juste ?</title>
+<style>
+body{font:17px/1.5 system-ui,sans-serif;margin:0;background:#16171b;color:#eee}
+main{max-width:820px;margin:0 auto;padding:20px 22px 40px}
+kbd{background:#2c2e36;border:1px solid #555;border-radius:6px;padding:1px 8px;font:600 14px ui-monospace,monospace}
+h1{font-size:24px;margin:8px 0 4px}h2{font-size:22px;margin:14px 0 4px}
+button{font:inherit;padding:6px 14px;border-radius:8px;border:1px solid #777;background:#2c2e36;color:#eee;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button.on{background:#3b5bdb;border-color:#91a7ff;color:#fff}button.pr{background:#3b5bdb;border-color:#5c7cfa}
+.haut{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#aab}
+#prog{display:flex;gap:3px;margin:6px 0 0}#prog i{flex:1;height:7px;border-radius:3px;background:#2c2e36}#prog i.f{background:#5c7cfa}#prog i.c{background:#fff}
+.intro{color:#ccd;font-size:16px;margin:0 0 8px}
+#num{font-size:18px;font-weight:600;margin-top:10px}
+#bar{height:64px;background:#24262d;border-radius:8px;position:relative;margin:8px 0 4px;overflow:hidden;cursor:pointer}
+.z{position:absolute;top:0;bottom:0;opacity:.42;background:#4c6ef5}.m{position:absolute;top:0;bottom:0;width:3px;background:#ff6b6b}#pos{position:absolute;left:0;top:0;bottom:0;width:2px;background:#fff}
+.sous{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#99a}#marq{color:#ff9d9d;min-height:24px;font-size:15px}
+.q{border:1px solid #3a3d47;border-radius:10px;padding:6px 12px;margin:6px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.q.nx{border-color:#91a7ff;background:#1f2333}.q.off{opacity:.35}
+.q b{flex:1;font-size:16px;font-weight:600;min-width:210px}.q .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.q .r button{font-size:16px;padding:4px 10px}.q small{color:#99a;font-size:14px}
+#c{width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px;border:1px solid #666;background:#24262d;color:#eee;margin-top:2px}
+#msg{min-height:26px;color:#ffd43b;margin-top:8px}
+.k{font-size:14px;color:#aab;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 16px}.k span{white-space:nowrap}
+.cache{display:none}
+</style>
+<main>
+<section id="accueil">
+<h1>La musique produite sonne-t-elle juste ?</h1>
+<p class="intro">__N__ extraits, __MIN__ minutes de son si tu écoutes tout jusqu'au bout. Chaque extrait est <b>la partie générée seule</b> (en bleu sur la barre), avec 3 secondes de vraie musique avant et 3 secondes après, pour l'oreille.</p>
+<p class="intro">La question ne porte <b>pas</b> sur la transition. Elle porte seulement sur la musique produite dans la zone bleue : est-ce qu'elle sonne faux ou cassé, et qu'est-ce qu'elle vaut comme musique. Trois réponses par extrait :</p>
+<p class="intro">1. « Ça sonne faux ou cassé ? » oui ou non. 2. Si oui, quoi (plusieurs réponses possibles) : fausses notes, pas en rythme, son abîmé, vide ou trou, voix inventée. 3. La qualité musicale, de 1 à 5.</p>
+<p class="intro">Tu peux répondre dès que tu en as assez entendu, puis passer au suivant. Tes réponses sont gardées : tu peux t'arrêter quand tu veux et reprendre plus tard, la page revient au même endroit. À la fin, ou avec la touche <kbd>E</kbd>, le fichier <b>__NOM__.csv</b> part dans tes téléchargements : c'est lui qu'il me faut.</p>
+<p id="etat" class="intro"></p>
+<p><kbd>Entrée</kbd> <span id="quoi"></span></p>
+</section>
+
+<section id="travail" class="cache">
+<div class="haut"><span id="ou"></span><span id="reste"></span></div><div id="prog"></div>
+<div id="num"></div>
+<div id="lecteur">
+<div id="bar"><div id="pos"></div></div>
+<div class="sous"><span>en bleu : la partie générée ; avant et après, 3 s de vraie musique</span><span id="tps"></span></div>
+<div id="marq"></div>
+</div>
+<div id="qs"></div>
+<input id="c" placeholder="commentaire, si tu veux (touche C pour écrire, Entrée pour revenir)">
+<div id="msg" role="status"></div>
+<div class="k" id="touches"></div>
+</section>
+
+<section id="fin" class="cache">
+<h1 id="ftitre"></h1><p class="intro" id="ftexte"></p>
+<p><button onclick="exporter()">Exporter encore (E)</button> <button onclick="accueil()">Accueil (Échap)</button></p>
+</section>
+<audio id="a" preload="auto"></audio>
+</main>
+<script>
+// X: the excerpts in listening order (neutral name, file, duration, generated zone); nothing here says where an excerpt comes from
+const X=__CLIPS__,CLE='__CLE__',NOM='__NOM__',$=x=>document.getElementById(x),a=$('a'),c=$('c');
+const QUOI=[['f','fausses_notes','fausses notes'],['t','pas_en_rythme','pas en rythme'],['a','son_abime','son abîmé'],['v','vide_ou_trou','vide ou trou'],['i','voix_inventee','voix inventée']];
+let S={rep:{}};try{S=JSON.parse(localStorage.getItem(CLE))||S}catch(e){}
+let i=-1,ecran='accueil',passe=false,der=null,TK=0;
+const garde=()=>{try{localStorage.setItem(CLE,JSON.stringify(S))}catch(e){}};
+const rep=x=>S.rep[x.id]||{q:{},m:[],c:'',e:0,s:0};
+// an excerpt is complete when answers 1 and 3 are given, and answer 2 if answer 1 is "yes"
+const fait=x=>{const q=rep(x).q;return !!q.faux&&!!q.qualite&&(q.faux=='non'||(q.quoi||[]).length>0)};
+const manque=x=>{const q=rep(x).q;return !q.faux?'faux':(q.faux=='oui'&&!(q.quoi||[]).length)?'quoi':!q.qualite?'qualite':''};
+const mn=s=>Math.max(1,Math.round(s/60))+' min';
+function montre(){['accueil','travail','fin'].forEach(n=>$(n).classList.toggle('cache',ecran!=n))}
+function accueil(){arret();ecran='accueil';montre();const n=X.filter(fait).length,k=X.findIndex(x=>!fait(x));
+ $('etat').textContent=n?n+' extraits sur '+X.length+' ont leurs réponses.':'';
+ $('quoi').textContent=k<0?': tout est fait, merci. E pour exporter encore.':(n||X.some(x=>rep(x).e>0)?'reprendre à l\'extrait '+(k+1):'commencer')}
+function arret(){if(ecran=='travail')note_c();a.pause()}
+function va(k){if(k>=X.length){fin();return}i=k;passe=false;msg('');der=null;ecran='travail';montre();const x=X[i],p=rep(x);p.e++;S.rep[x.id]=p;garde();c.value=p.c;joue(x,0);dessine();window.scrollTo(0,0)}
+function fin(){a.pause();ecran='fin';montre();const n=X.filter(fait).length;$('ftitre').textContent=n==X.length?'Terminé, merci':'Fin de la page, avec des réponses manquantes ('+n+' sur '+X.length+')';
+ $('ftexte').textContent='Tes réponses sont enregistrées et le fichier '+NOM+'.csv vient de partir dans tes téléchargements. C\'est ce fichier qu\'il me faut.';exporter()}
+function joue(x,t){if(!a.src.endsWith(x.f))a.src=x.f;const tk=++TK,f=()=>{if(tk!=TK)return;a.currentTime=t;const r=a.play();if(r&&r.catch)r.catch(()=>msg('Appuie sur Espace pour lancer le son.'))};if(a.readyState>0)f();else a.addEventListener('loadedmetadata',f,{once:true})}
+a.addEventListener('error',()=>{if(a.getAttribute('src'))msg('Ce son ne se charge pas : dis-le-moi et passe au suivant.')});
+function dessine(){const x=X[i],p=rep(x),q=p.q,nx=manque(x);
+ $('ou').textContent='Extrait '+(i+1)+' sur '+X.length;$('reste').textContent='encore '+mn(X.slice(i).reduce((s,z)=>s+z.d,0))+' de son';
+ $('prog').innerHTML=X.map((z,j)=>'<i class="'+(j==i?'c':fait(z)?'f':'')+'"></i>').join('');$('num').textContent='Extrait '+(i+1);barre(x,p.m);
+ const b=(on,k,t,f)=>'<button class="'+(on?'on':'')+'" onclick="'+f+'"><kbd>'+k+'</kbd> '+t+'</button>';
+ $('qs').innerHTML='<div class="q'+(nx=='faux'?' nx':'')+'"><b>1. Ça sonne faux ou cassé ?</b><div class=r>'+b(q.faux=='oui','O','oui',"rp('faux','oui')")+b(q.faux=='non','N','non',"rp('faux','non')")+'</div></div>'+
+  '<div class="q'+(nx=='quoi'?' nx':'')+(q.faux=='oui'?'':' off')+'"><b>2. Si oui, quoi ? <small>(plusieurs possibles)</small></b><div class=r>'+QUOI.map(z=>b((q.quoi||[]).includes(z[1]),z[0].toUpperCase(),z[2],"bascule('"+z[1]+"')")).join('')+'</div></div>'+
+  '<div class="q'+(nx=='qualite'?' nx':'')+'"><b>3. Qualité musicale de la partie générée</b><div class=r><small>très mauvaise</small>'+[1,2,3,4,5].map(v=>'<button class="'+(q.qualite==v?'on':'')+'" onclick="rp(\'qualite\','+v+')">'+v+'</button>').join('')+'<small>très bonne</small></div></div>';
+ $('touches').innerHTML=[['O','oui'],['N','non'],['F T A V I','le ou les défauts (si oui)'],['1 à 5','la qualité'],['0','effacer la dernière réponse'],['M','ça cloche ici'],['⌫','enlever la dernière marque'],['Entrée','suivant'],['P','précédent'],['Z','début de la zone'],['R','du début'],['Espace','pause'],['← →','2 s'],['C','commentaire'],['E','exporter'],['Échap','accueil']].map(z=>'<span><kbd>'+z[0]+'</kbd> '+z[1]+'</span>').join('')}
+function barre(x,M){const b=$('bar');b.querySelectorAll('.m,.z').forEach(z=>z.remove());const pose=(cl,g,w)=>{const d=document.createElement('div');d.className=cl;d.style.left=g/x.d*100+'%';if(w)d.style.width=w/x.d*100+'%';b.appendChild(d)};
+ pose('z',x.z[0],x.z[1]-x.z[0]);M.forEach(t=>pose('m',t));$('marq').textContent=M.length?'Marques : '+M.map(t=>t.toFixed(1)+' s').join(', '):''}
+const msg=t=>{$('msg').textContent=t};
+function note_c(){const x=X[i];if(x&&S.rep[x.id]){S.rep[x.id].c=c.value;garde()}}
+function maj(f){if(ecran!='travail')return;const p=S.rep[X[i].id];passe=false;msg('');f(p);p.t=Date.now();garde();dessine()}
+function rp(k,v){maj(p=>{p.q[k]=v;if(k=='faux'&&v=='non')delete p.q.quoi})}
+function bascule(v){maj(p=>{if(p.q.faux!='oui'){msg('Réponds d\'abord « oui » à la première question (touche O).');return}const l=p.q.quoi||[];p.q.quoi=l.includes(v)?l.filter(z=>z!=v):l.concat([v])})}
+function efface(){maj(p=>{const q=p.q;if(q.qualite)delete q.qualite;else if((q.quoi||[]).length)q.quoi=q.quoi.slice(0,-1);else if(q.faux)delete q.faux})}
+function suivant(){if(ecran=='accueil'){const k=X.findIndex(x=>!fait(x));va(k<0?0:k);return}if(ecran=='fin'){accueil();return}
+ note_c();const nx=manque(X[i]);if(nx&&!passe){passe=true;msg((nx=='faux'?'Il manque la première réponse (O ou N).':nx=='quoi'?'Tu as répondu oui : dis quel défaut (F, T, A, V ou I).':'Il manque la qualité (1 à 5).')+' Entrée encore une fois pour passer sans répondre.');return}va(i+1)}
+function precedent(){if(ecran=='fin'){va(X.length-1);return}if(ecran!='travail')return;note_c();if(i>0)va(i-1)}
+a.addEventListener('timeupdate',()=>{if(ecran!='travail')return;const x=X[i],t=a.currentTime;$('pos').style.left=t/x.d*100+'%';$('tps').textContent=t.toFixed(0)+' / '+x.d.toFixed(0)+' s';
+ if(!a.paused){const p=S.rep[x.id];if(der!==null&&t>der&&t-der<1.5)p.s=Math.round((p.s+t-der)*100)/100;der=t}});
+$('bar').addEventListener('click',e=>{if(ecran!='travail'||!a.getAttribute('src'))return;const r=$('bar').getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*X[i].d});
+document.addEventListener('click',()=>{if(document.activeElement&&document.activeElement.tagName=='BUTTON')document.activeElement.blur()});
+c.addEventListener('input',note_c);
+document.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key.toLowerCase();
+ if(document.activeElement===c){if(k=='enter'||k=='escape'){e.preventDefault();e.stopPropagation();note_c();c.blur()}return}
+ if(k=='enter'){e.preventDefault();if(!e.repeat)suivant();return}
+ if(k=='e'){if(ecran=='travail')note_c();exporter();return}
+ if(k=='p'&&ecran!='accueil'){precedent();return}
+ if(k=='escape'&&ecran!='accueil'){accueil();return}
+ if(ecran!='travail')return;const ch=/^(?:Digit|Numpad)([0-9])$/.exec(e.code||''),v=ch?+ch[1]:/^[0-9]$/.test(e.key)?+e.key:-1; // par la place de la touche : sur un clavier français, les chiffres marchent sans Maj
+ const d=QUOI.find(z=>z[0]==k);
+ if(k==' '){e.preventDefault();if(a.getAttribute('src'))a.paused?a.play():a.pause()}
+ else if(k=='arrowleft'||k=='arrowright'){e.preventDefault();a.currentTime=Math.max(0,a.currentTime+(k=='arrowleft'?-1:1)*(e.shiftKey?0.25:2))}
+ else if(k=='r'){a.currentTime=0;a.play()}
+ else if(k=='z'){a.currentTime=Math.max(0,X[i].z[0]-1);a.play()}
+ else if(k=='c'){e.preventDefault();c.focus()}
+ else if(k=='m')maj(p=>{p.m.push(Math.round(a.currentTime*100)/100);p.m.sort((x,y)=>x-y)});
+ else if(k=='backspace'){e.preventDefault();maj(p=>p.m.pop())}
+ else if(k=='o'||k=='n')rp('faux',k=='o'?'oui':'non');
+ else if(d)bascule(d[1]);
+ else if(v>=1&&v<=5)rp('qualite',v);
+ else if(v==0)efface()});
+// export: one line per excerpt heard, in page order
+function texte(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"',L=['ecoute,bloc,page,id,reponses,marques_s,commentaire,nb_passages,secondes_ecoutees,heure,position'],h=t=>t?new Date(t).toLocaleString('sv'):'';
+ X.forEach((x,j)=>{const p=S.rep[x.id];if(!p)return;const r=[];if(p.q.faux)r.push('faux='+p.q.faux);if((p.q.quoi||[]).length)r.push('quoi='+p.q.quoi.join('+'));if(p.q.qualite)r.push('qualite='+p.q.qualite);
+  L.push([1,1,q(NOM),q(x.id),q(r.join(';')),q(p.m.join(' ')),q(p.c),p.e,p.s,q(h(p.t)),j+1].join(','))});return L.join('\n')+'\n'}
+function exporter(){const y=document.createElement('a');y.href=URL.createObjectURL(new Blob([texte()],{type:'text/csv'}));y.download=NOM+'.csv';document.body.appendChild(y);y.click();y.remove();if(ecran=='travail')msg('Exporté dans tes téléchargements : '+NOM+'.csv')}
+accueil();
+</script>
+</html>

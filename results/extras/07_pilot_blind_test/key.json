@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "xwgm4l": {
+   "pair": "song05-song08",
+   "system": "X",
+   "clip": "song05-song08_X",
+   "repeat": false
+  },
+  "87lrau": {
+   "pair": "song05-song08",
+   "system": "G",
+   "clip": "song05-song08_G",
+   "repeat": false
+  },
+  "4ndr3k": {
+   "pair": "song05-song08",
+   "system": "P",
+   "clip": "song05-song08_P",
+   "repeat": false
+  },
+  "484bgc": {
+   "pair": "song05-song08",
+   "system": "S",
+   "clip": "song05-song08_S",
+   "repeat": false
+  },
+  "hftek7": {
+   "pair": "song05-song08",
+   "system": "P",
+   "clip": "song05-song08_P",
+   "repeat": true
+  },
+  "2ksuim": {
+   "pair": "song03-song02",
+   "system": "X",
+   "clip": "song03-song02_X",
+   "repeat": false
+  },
+  "jxard2": {
+   "pair": "song03-song02",
+   "system": "G",
+   "clip": "song03-song02_G",
+   "repeat": false
+  },
+  "pxsodg": {
+   "pair": "song03-song02",
+   "system": "P",
+   "clip": "song03-song02_P",
+   "repeat": false
+  },
+  "j78pcc": {
+   "pair": "song03-song02",
+   "system": "S",
+   "clip": "song03-song02_S",
+   "repeat": false
+  },
+  "yk0l0x": {
+   "pair": "song03-song02",
+   "system": "G",
+   "clip": "song03-song02_G",
+   "repeat": true
+  },
+  "ffo2u0": {
+   "pair": "song17-song20",
+   "system": "X",
+   "clip": "song17-song20_X",
+   "repeat": false
+  },
+  "ejhkqd": {
+   "pair": "song17-song20",
+   "system": "G",
+   "clip": "song17-song20_G",
+   "repeat": false
+  },
+  "kp4nce": {
+   "pair": "song17-song20",
+   "system": "P",
+   "clip": "song17-song20_P",
+   "repeat": false
+  },
+  "lmq667": {
+   "pair": "song17-song20",
+   "system": "S",
+   "clip": "song17-song20_S",
+   "repeat": false
+  },
+  "lphemu": {
+   "pair": "song17-song20",
+   "system": "P",
+   "clip": "song17-song20_P",
+   "repeat": true
+  }
+ },
+ "repeats": {
+  "song05-song08": "P",
+  "song03-song02": "G",
+  "song17-song20": "P"
+ },
+ "orders": {
+  "listener1": [
+   "kp4nce",
+   "87lrau",
+   "hftek7",
+   "pxsodg",
+   "xwgm4l",
+   "lmq667",
+   "484bgc",
+   "4ndr3k",
+   "ffo2u0",
+   "ejhkqd",
+   "j78pcc",
+   "yk0l0x",
+   "jxard2",
+   "lphemu",
+   "2ksuim"
+  ],
+  "listener2": [
+   "jxard2",
+   "ffo2u0",
+   "xwgm4l",
+   "4ndr3k",
+   "87lrau",
+   "pxsodg",
+   "484bgc",
+   "yk0l0x",
+   "ejhkqd",
+   "hftek7",
+   "2ksuim",
+   "kp4nce",
+   "lphemu",
+   "j78pcc",
+   "lmq667"
+  ]
+ },
+ "written_before_listening": true
+}

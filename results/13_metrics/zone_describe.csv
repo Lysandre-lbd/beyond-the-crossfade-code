@@ -1,0 +1,7 @@
+system,name,renders,pairs,fad_mert,fad_mert_sd,fad_clap,fad_clap_sd,kad_mert,kad_clap,audiobox_pq_mean,audiobox_pq_sd,key_agrees_A_or_B,key_agrees_A,key_agrees_B,key_within_one_fifth_A_or_B,tempo_agrees_A_or_B,tempo_agrees_A,tempo_agrees_B
+G,INP (pretrained model alone),222,15,7.542,0.1418,0.3208,0.0054,1.2969,74.1279,7.8387,0.2476,0.7477,0.509,0.509,0.8964,0.991,0.9685,0.991
+P,PM (pair model alone),102,4,13.3429,0.2107,0.3372,0.0037,3.3871,75.5345,8.0957,0.2751,0.5392,0.4608,0.2745,1.0,1.0,1.0,1.0
+S,full system (early version),30,2,26.3917,0.218,0.4905,0.0,7.918,121.8318,7.8813,0.335,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+F1,full system (with a pair model),72,5,15.1301,0.2224,0.4028,0.0045,3.2363,91.3038,8.0366,0.2032,0.6667,0.6667,0.3333,0.9861,1.0,1.0,1.0
+F6,full system (without a pair model),108,14,11.9269,0.1433,0.3281,0.0025,3.6022,77.0654,7.9336,0.1661,0.7315,0.4537,0.5926,0.8981,1.0,1.0,1.0
+real,real music (control half),58,19,4.4351,0.0813,0.0889,0.0022,0.344,4.9252,7.8025,0.393,0.7931,0.7931,,0.9483,1.0,1.0,

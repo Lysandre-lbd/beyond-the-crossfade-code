@@ -1,0 +1,23 @@
+# Main environment. Python 3.12 or later is required (we ran 3.12; 3.13 also installs) (numpy 2.5, scipy 1.18 and librosa 1.0 do not install on 3.11).
+#   python3.12 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# Also needed on the PATH: ffmpeg, and the Rubber Band command-line tool (rubberband 4.0.0).
+# These versions are the ones we ran, on macOS (Apple Silicon). They also resolve on Linux x86-64, where torch
+# brings its CUDA libraries (several GB).
+#
+# Not installed by this file, each in its own environment (see README.md, "Installation"):
+#   - Stable Audio 3 and its MLX port (mlx; Apple Silicon only): 03_pretrained, 05_pair_model, 06_full_system and appendix_B/12_arrival_in_b
+#   - All-In-One, MLX port (all-in-one-mlx 1.0.14, mlx 0.32.4; Apple Silicon): sections in 00_data
+#   - the measures of 13_metrics (essentia, audiobox_aesthetics, laion_clap, muq, hydra-core, omegaconf): 13_metrics/README.md
+#   - mlx-whisper (Apple Silicon) and essentia for appendix_B/09_medley_analysis: see its README
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+librosa==1.0.0
+torch==2.14.1
+torchaudio==2.11.0        # required by beat_this; if it fails to load with torch 2.14.1, use 2.11.1
+demucs==4.1.0
+beat_this==1.1.0
+pyloudnorm==0.2.0
+pandas==3.0.6             # 01_judge and 14_listening_study
+transformers==5.19.0      # MERT, loaded by 01_judge/extract_mert.py (which 07_blind_test calls)
+matplotlib               # optional: draws fig4.png and fig5.png in 14_listening_study/report_numbers.py

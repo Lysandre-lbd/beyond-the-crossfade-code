@@ -1,0 +1,4 @@
+outgoing,incoming,leaving_s,leaving_rule,recognised_s,gone_s,voice_end_s,first_bar_without_drums_s,without_voice_s,length_s,confidence_incoming
+song28,song29,191.1,fall of the drums,201.8,196.4,194.5,196.44,7.3,10.7,sure
+song29,song30,326.7,fall of the drums,403.9,327.3,326.8,327.28,77.1,77.2,sure
+song30,song29,516.5,fall of the drums,528.8,518.8,513.4,518.8,15.4,12.3,probable

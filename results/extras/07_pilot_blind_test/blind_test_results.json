@@ -1,0 +1,147 @@
+{
+ "n_clips": 12,
+ "listeners": 2,
+ "per_system": {
+  "X": {
+   "listener1": 1.0,
+   "listener2": 2.6666666666666665,
+   "mean": 1.8333333333333333
+  },
+  "G": {
+   "listener1": 2.3333333333333335,
+   "listener2": 1.3333333333333333,
+   "mean": 1.8333333333333333
+  },
+  "P": {
+   "listener1": 3.0,
+   "listener2": 3.3333333333333335,
+   "mean": 3.1666666666666665
+  },
+  "S": {
+   "listener1": 3.6666666666666665,
+   "listener2": 4.0,
+   "mean": 3.8333333333333335
+  }
+ },
+ "per_pair": {
+  "song05-song08": {
+   "X": {
+    "listener1": 1,
+    "listener2": 4,
+    "mean": 2.5
+   },
+   "G": {
+    "listener1": 1,
+    "listener2": 1,
+    "mean": 1.0
+   },
+   "P": {
+    "listener1": 2,
+    "listener2": 3,
+    "mean": 2.5
+   },
+   "S": {
+    "listener1": 4,
+    "listener2": 4,
+    "mean": 4.0
+   }
+  },
+  "song03-song02": {
+   "X": {
+    "listener1": 1,
+    "listener2": 3,
+    "mean": 2.0
+   },
+   "G": {
+    "listener1": 2,
+    "listener2": 1,
+    "mean": 1.5
+   },
+   "P": {
+    "listener1": 5,
+    "listener2": 4,
+    "mean": 4.5
+   },
+   "S": {
+    "listener1": 4,
+    "listener2": 3,
+    "mean": 3.5
+   }
+  },
+  "song17-song20": {
+   "X": {
+    "listener1": 1,
+    "listener2": 1,
+    "mean": 1.0
+   },
+   "G": {
+    "listener1": 4,
+    "listener2": 2,
+    "mean": 3.0
+   },
+   "P": {
+    "listener1": 2,
+    "listener2": 3,
+    "mean": 2.5
+   },
+   "S": {
+    "listener1": 3,
+    "listener2": 5,
+    "mean": 4.0
+   }
+  }
+ },
+ "spearman": 0.41231343283582095,
+ "clips_rated_by_both": 12,
+ "repeats": {
+  "song05-song08": {
+   "system": "P",
+   "listener1": 0,
+   "listener2": 0
+  },
+  "song03-song02": {
+   "system": "G",
+   "listener1": 0,
+   "listener2": 0
+  },
+  "song17-song20": {
+   "system": "P",
+   "listener1": 1,
+   "listener2": 0
+  }
+ },
+ "mean_repeat_gap": 0.16666666666666666,
+ "judge": {
+  "X": {
+   "J_entree": 33.86558151245117,
+   "J_arrivee": 37.30987739562988,
+   "J_dedans_min": 31.542802174886067,
+   "timbre_max": 0.17563448349634805
+  },
+  "G": {
+   "J_entree": 33.107035319010414,
+   "J_arrivee": 37.599143981933594,
+   "J_dedans_min": 27.642622629801433,
+   "timbre_max": 0.16370338201522827
+  },
+  "P": {
+   "J_entree": 34.19963518778483,
+   "J_arrivee": 29.77511469523112,
+   "J_dedans_min": 27.13909848531087,
+   "timbre_max": 0.2961009343465169
+  },
+  "S": {
+   "J_entree": 37.7599983215332,
+   "J_arrivee": 38.02285512288412,
+   "J_dedans_min": 29.297856012980144,
+   "timbre_max": 0.21414577960968018
+  }
+ },
+ "order_by": {
+  "J_entree": "S > P > X > G",
+  "J_arrivee": "S > G > X > P",
+  "J_dedans_min": "X > S > G > P",
+  "timbre_max": "G > X > S > P",
+  "listeners": "S > P > X > G"
+ }
+}

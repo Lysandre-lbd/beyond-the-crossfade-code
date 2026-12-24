@@ -1,0 +1,385 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "pair": "Song 18 → Song 22",
+   "key": "song18-song22",
+   "category": "ready (strict)",
+   "has_model": true,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 5,
+    "passing_not_duplicate": 4,
+    "duplicates": 1,
+    "invented_voice": 0,
+    "best_pq": 8.27623176574707,
+    "median_pq": 8.226802349090576,
+    "missing_pq": 0
+   },
+   "P": {
+    "n": 6,
+    "passing": 1,
+    "passing_not_duplicate": 1,
+    "duplicates": 1,
+    "invented_voice": 0,
+    "best_pq": 8.424176216125488,
+    "median_pq": 8.38715648651123,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 8.277162551879883,
+    "median_pq": 7.94508695602417,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 2,
+   "pair": "Song 24 → Song 27",
+   "key": "song24-song27",
+   "category": "ready (broad)",
+   "has_model": true,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 8.002613067626953,
+    "median_pq": 7.879102468490601,
+    "missing_pq": 0
+   },
+   "P": {
+    "n": 6,
+    "passing": 1,
+    "passing_not_duplicate": 1,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 8.373468399047852,
+    "median_pq": 8.249995231628418,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 2,
+    "passing_not_duplicate": 2,
+    "duplicates": 0,
+    "invented_voice": 4,
+    "best_pq": 8.018799781799316,
+    "median_pq": 7.674886226654053,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 3,
+   "pair": "Song 20 → Song 17",
+   "key": "song20-song17",
+   "category": "ready (strict)",
+   "has_model": false,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 5,
+    "passing_not_duplicate": 5,
+    "duplicates": 0,
+    "invented_voice": 1,
+    "best_pq": 8.112014770507812,
+    "median_pq": 7.979811668395996,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 1,
+    "passing_not_duplicate": 1,
+    "duplicates": 0,
+    "invented_voice": 4,
+    "best_pq": 8.171220779418945,
+    "median_pq": 8.041093111038208,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 4,
+   "pair": "Song 17 → Song 28",
+   "key": "song17-song28",
+   "category": "ready (broad)",
+   "has_model": false,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 6,
+    "passing_not_duplicate": 6,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 7.843353271484375,
+    "median_pq": 7.741582870483398,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 8.34183406829834,
+    "median_pq": 8.233668327331543,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 5,
+   "pair": "Song 28 → Song 20",
+   "key": "song28-song20",
+   "category": "ready (broad)",
+   "has_model": false,
+   "exits": 1,
+   "F": {
+    "n": 6,
+    "passing": 1,
+    "passing_not_duplicate": 1,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 7.926776885986328,
+    "median_pq": 7.80944561958313,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 7.927292823791504,
+    "median_pq": 7.507764577865601,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 6,
+   "pair": "Song 10 → Song 24",
+   "key": "song10-song24",
+   "category": "ready (broad)",
+   "has_model": false,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 8.085989952087402,
+    "median_pq": 8.016046524047852,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 1,
+    "best_pq": 8.234914779663086,
+    "median_pq": 8.12699556350708,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 7,
+   "pair": "Song 25 → Song 29",
+   "key": "song25-song29",
+   "category": "ready (broad)",
+   "has_model": false,
+   "exits": 1,
+   "F": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 1,
+    "invented_voice": 1,
+    "best_pq": 8.04405689239502,
+    "median_pq": 7.908182382583618,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 8.134988784790039,
+    "median_pq": 8.000240802764893,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 8,
+   "pair": "Song 16 → Song 04",
+   "key": "song16-song04",
+   "category": "ready (broad)",
+   "has_model": false,
+   "exits": 1,
+   "F": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 3,
+    "invented_voice": 0,
+    "best_pq": 8.252043724060059,
+    "median_pq": 8.112049579620361,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 8.080672264099121,
+    "median_pq": 7.924052476882935,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 9,
+   "pair": "Song 03 → Song 02",
+   "key": "song03-song02",
+   "category": "hard",
+   "has_model": true,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 3,
+    "passing_not_duplicate": 1,
+    "duplicates": 4,
+    "invented_voice": 0,
+    "best_pq": 8.088724136352539,
+    "median_pq": 8.055681705474854,
+    "missing_pq": 0
+   },
+   "P": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 8.213578224182129,
+    "median_pq": 8.191354274749756,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 5,
+    "best_pq": 8.035266876220703,
+    "median_pq": 7.951377630233765,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 10,
+   "pair": "Song 05 → Song 08",
+   "key": "song05-song08",
+   "category": "hard",
+   "has_model": true,
+   "exits": 1,
+   "F": {
+    "n": 6,
+    "passing": 6,
+    "passing_not_duplicate": 1,
+    "duplicates": 5,
+    "invented_voice": 0,
+    "best_pq": 7.553252696990967,
+    "median_pq": 7.475245475769043,
+    "missing_pq": 0
+   },
+   "P": {
+    "n": 6,
+    "passing": 2,
+    "passing_not_duplicate": 2,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 7.778326988220215,
+    "median_pq": 7.659149169921875,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 7.77524471282959,
+    "median_pq": 7.700010538101196,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 11,
+   "pair": "Song 08 → Song 14",
+   "key": "song08-song14",
+   "category": "hard",
+   "has_model": false,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 2,
+    "best_pq": 8.213784217834473,
+    "median_pq": 8.168492794036865,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 6,
+    "best_pq": 8.05996322631836,
+    "median_pq": 7.874611139297485,
+    "missing_pq": 0
+   }
+  },
+  {
+   "n": 12,
+   "pair": "Song 10 → Song 18",
+   "key": "song10-song18",
+   "category": "hard",
+   "has_model": false,
+   "exits": 2,
+   "F": {
+    "n": 6,
+    "passing": 6,
+    "passing_not_duplicate": 6,
+    "duplicates": 0,
+    "invented_voice": 0,
+    "best_pq": 8.076738357543945,
+    "median_pq": 8.012288570404053,
+    "missing_pq": 0
+   },
+   "G": {
+    "n": 6,
+    "passing": 0,
+    "passing_not_duplicate": 0,
+    "duplicates": 0,
+    "invented_voice": 3,
+    "best_pq": 8.273515701293945,
+    "median_pq": 8.196818351745605,
+    "missing_pq": 0
+   }
+  }
+ ],
+ "M_full_system": 7,
+ "M_pretrained": 2,
+ "M_pair_model": 3,
+ "pairs_with_model": 4,
+ "N": 12
+}

@@ -1,0 +1,7 @@
+song,side,zone_start_s,zone_end_s,bpm,drums_minus_other_dB,bass_minus_other_dB
+song28,record,60.0,165.0,125.0,13.1,9.8
+song28,medley,86.0,190.0,90.9,2.5,6.1
+song29,record,20.0,200.0,100.0,11.5,6.0
+song29,medley,215.0,295.0,96.8,6.6,0.4
+song30,record,20.0,230.0,88.2,-1.1,2.6
+song30,medley,431.0,510.0,93.7,8.6,1.6

@@ -1,0 +1,8 @@
+# The judge was trained on Colab (Tesla T4) with transformers 5.22.1; the pins below are the local environment used for extraction and evaluation.
+torch==2.14.1
+transformers==5.19.0      # MERT-v1-95M is loaded with trust_remote_code; its 12 layers are captured by hooks
+demucs==4.1.0             # htdemucs weights are read from the Hugging Face cache (adefossez/HTDemucs)
+librosa==1.0.0
+soundfile==0.14.0
+numpy==2.5.4
+pandas==3.0.6

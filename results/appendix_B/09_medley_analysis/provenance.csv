@@ -1,0 +1,21 @@
+record,medley_start_s,medley_end_s,record_start_s,record_end_s,stem,onset_correlation,drift_ms,spectrum_correlation,voice_gap_cents,voice_transposition_semitones,verdict
+song28,69.5,129.5,58.1,106.0,vocals,0.122,72.0,0.13,220.0,-0.0,played again
+song28,69.5,129.5,58.1,106.0,drums,0.084,102.4,-0.012,,,played again
+song28,69.5,129.5,58.1,106.0,bass,0.096,123.3,0.061,,,played again
+song28,69.5,129.5,58.1,106.0,other,0.087,60.0,0.293,,,played again
+song28,174.4,192.8,167.9,185.8,vocals,0.107,105.9,-0.008,370.0,-0.0,played again
+song28,174.4,192.8,167.9,185.8,drums,0.24,56.9,-0.064,,,played again
+song28,174.4,192.8,167.9,185.8,bass,0.147,74.3,0.147,,,played again
+song28,174.4,192.8,167.9,185.8,other,0.334,5.6,-0.05,,,played again
+song29,201.8,261.8,5.0,66.3,vocals,0.25,117.5,0.45,190.0,-0.0,played again
+song29,201.8,261.8,5.0,66.3,drums,0.367,27.6,0.217,,,played again
+song29,201.8,261.8,5.0,66.3,bass,0.381,93.5,0.226,,,played again
+song29,201.8,261.8,5.0,66.3,other,0.15,82.5,0.11,,,played again
+song30,403.9,427.1,11.4,40.1,vocals,0.247,134.9,0.346,80.0,0.0,played again
+song30,403.9,427.1,11.4,40.1,drums,0.116,80.9,0.087,,,played again
+song30,403.9,427.1,11.4,40.1,bass,0.105,52.3,0.101,,,played again
+song30,403.9,427.1,11.4,40.1,other,0.153,64.9,-0.016,,,played again
+song30,428.1,472.1,81.0,131.5,vocals,0.145,65.4,0.036,380.0,-0.0,played again
+song30,428.1,472.1,81.0,131.5,drums,0.222,62.6,0.086,,,played again
+song30,428.1,472.1,81.0,131.5,bass,0.111,88.0,-0.023,,,played again
+song30,428.1,472.1,81.0,131.5,other,0.241,162.9,0.044,,,played again

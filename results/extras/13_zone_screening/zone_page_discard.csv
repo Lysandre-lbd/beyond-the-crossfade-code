@@ -1,0 +1,102 @@
+set,measure,key,window,direction,n_good,n_bad,auc_all,auc_within_pair,within_pair_comparisons,pairs,bad_discarded_at_90,threshold_at_90,enough_clips,discards
+page_wrong_or_broken,8a The precedence judge,J_arrival,arrival,1,19,8,0.6316,0.75,4,2,0.0,18.9603,False,False
+page_wrong_or_broken,8a The precedence judge,J_entry,entry,1,21,9,0.5185,0.75,4,2,0.2222,28.3615,False,False
+page_wrong_or_broken,8a The precedence judge,J_inside_mean,Z,1,21,9,0.3439,0.25,4,2,0.0,32.8633,False,False
+page_wrong_or_broken,8a The precedence judge,J_inside_min,Z,1,21,9,0.3651,0.5,4,2,0.1111,18.6491,False,False
+page_wrong_or_broken,8a The precedence judge,J_mean_E,E,1,21,9,0.4233,0.25,4,2,0.0,35.0737,False,False
+page_wrong_or_broken,8a The precedence judge,J_mean_W8,W8,1,21,9,0.4497,0.25,4,2,0.1111,31.0961,False,False
+page_wrong_or_broken,8a The precedence judge,J_min_E,E,1,21,9,0.4444,0.75,4,2,0.1111,17.8157,False,False
+page_wrong_or_broken,8a The precedence judge,J_min_W8,W8,1,21,9,0.3862,0.25,4,2,0.1111,26.3813,False,False
+page_wrong_or_broken,2 Audiobox CE (enjoyment),ab_CE_E,E,1,21,9,0.7302,0.75,4,2,0.3333,7.323,False,False
+page_wrong_or_broken,2 Audiobox CE (enjoyment),ab_CE_W8,W8,1,21,9,0.5132,1.0,4,2,0.2222,6.8654,False,False
+page_wrong_or_broken,2 Audiobox CE (enjoyment),ab_CE_Z,Z,1,21,9,0.7672,1.0,4,2,0.5556,7.2717,False,False
+page_wrong_or_broken,2 Audiobox CU (usefulness),ab_CU_E,E,1,21,9,0.7249,0.75,4,2,0.4444,7.621,False,False
+page_wrong_or_broken,2 Audiobox CU (usefulness),ab_CU_W8,W8,1,21,9,0.5185,0.75,4,2,0.1111,7.4222,False,False
+page_wrong_or_broken,2 Audiobox CU (usefulness),ab_CU_Z,Z,1,21,9,0.709,0.75,4,2,0.5556,7.6933,False,False
+page_wrong_or_broken,2 Audiobox PC (complexity),ab_PC_E,E,1,21,9,0.3915,0.0,4,2,0.2222,6.121,False,False
+page_wrong_or_broken,2 Audiobox PC (complexity),ab_PC_W8,W8,1,21,9,0.6561,0.5,4,2,0.5556,6.2173,False,False
+page_wrong_or_broken,2 Audiobox PC (complexity),ab_PC_Z,Z,1,21,9,0.2857,0.25,4,2,0.0,5.6499,False,False
+page_wrong_or_broken,2 Audiobox PQ (production quality),ab_PQ_E,E,1,21,9,0.7302,0.75,4,2,0.3333,7.6894,False,False
+page_wrong_or_broken,2 Audiobox PQ (production quality),ab_PQ_W8,W8,1,21,9,0.5873,0.75,4,2,0.1111,7.4046,False,False
+page_wrong_or_broken,2 Audiobox PQ (production quality),ab_PQ_Z,Z,1,21,9,0.672,0.75,4,2,0.4444,7.6169,False,False
+page_wrong_or_broken,Gates of the render's own chain: number of refusals,chain_gates_failures,Z,-1,21,9,0.7063,0.25,4,2,0.2222,2.0,False,False
+page_wrong_or_broken,Gates of the render's own chain: passes,chain_gates_pass,Z,1,21,9,0.619,0.25,4,2,0.0,0.0,False,False
+page_wrong_or_broken,"1c CLAP, zone against A",clap_AZ,Z,1,21,9,0.5714,0.5,4,2,0.0,0.3899,False,False
+page_wrong_or_broken,"1c CLAP, zone against B",clap_ZB,Z,1,21,9,0.545,1.0,4,2,0.3333,0.3536,False,False
+page_wrong_or_broken,"1a CLAP, distance to the reference",clap_dist_E,E,-1,21,9,0.1481,0.25,4,2,0.0,0.6748,False,False
+page_wrong_or_broken,"1a CLAP, distance to the reference",clap_dist_W8,W8,-1,21,9,0.619,0.25,4,2,0.2222,0.8212,False,False
+page_wrong_or_broken,"1a CLAP, distance to the reference",clap_dist_Z,Z,-1,21,9,0.1534,0.25,4,2,0.0,0.7653,False,False
+page_wrong_or_broken,"5b COCOLA, end against after",cocola_after_Z,Z,1,21,9,0.7619,1.0,4,2,0.6667,62.281,False,False
+page_wrong_or_broken,"5a COCOLA, before against start",cocola_before_W8,W8,1,21,9,0.6931,1.0,4,2,0.2222,60.28,False,False
+page_wrong_or_broken,"5a COCOLA, before against start",cocola_before_Z,Z,1,21,9,0.5873,0.5,4,2,0.1111,58.5722,False,False
+page_wrong_or_broken,"5c COCOLA, drums against the rest",cocola_drums_E,E,1,21,9,0.8466,0.75,4,2,0.7778,58.1715,False,False
+page_wrong_or_broken,"5c COCOLA, drums against the rest",cocola_drums_W8,W8,1,19,7,0.5789,1.0,1,1,0.0,44.2795,False,False
+page_wrong_or_broken,"5c COCOLA, drums against the rest",cocola_drums_Z,Z,1,21,9,0.873,0.75,4,2,0.7778,57.9807,False,False
+page_wrong_or_broken,"5c COCOLA, vocals against the rest",cocola_vocals_E,E,1,21,9,0.3069,0.0,4,2,0.1111,49.0062,False,False
+page_wrong_or_broken,"5c COCOLA, vocals against the rest",cocola_vocals_W8,W8,1,21,6,0.4127,0.5,4,2,0.1667,40.8761,False,False
+page_wrong_or_broken,"5c COCOLA, vocals against the rest",cocola_vocals_Z,Z,1,1,6,1.0,,0,0,1.0,64.7438,False,False
+page_wrong_or_broken,8d Dip,dip_E,E,-1,21,9,0.4947,0.375,4,2,0.2222,0.3,False,False
+page_wrong_or_broken,8d Dip,dip_W8,W8,-1,21,9,0.5556,0.375,4,2,0.2222,0.175,False,False
+page_wrong_or_broken,8d Dip,dip_Z,Z,-1,21,9,0.4524,0.375,4,2,0.2222,0.3,False,False
+page_wrong_or_broken,1e FAD MERT,fad_mert_E,E,-1,21,9,0.2275,0.25,4,2,0.0,44.1752,False,False
+page_wrong_or_broken,1e FAD MERT,fad_mert_W8,W8,-1,21,9,0.4974,0.25,4,2,0.0,80.0768,False,False
+page_wrong_or_broken,1e FAD MERT,fad_mert_Z,Z,-1,21,9,0.2222,0.25,4,2,0.0,58.6223,False,False
+page_wrong_or_broken,8e Key (circle of fifths),fifths_E,E,-1,21,9,0.3439,0.5,4,2,0.0,3.0,False,False
+page_wrong_or_broken,8e Key (circle of fifths),fifths_W8,W8,-1,21,9,0.5661,0.375,4,2,0.2222,1.0,False,False
+page_wrong_or_broken,8e Key (circle of fifths),fifths_Z,Z,-1,21,9,0.3201,0.5,4,2,0.0,3.0,False,False
+page_wrong_or_broken,Key of the zone against A (fifths),fifths_zone_A,Z,-1,21,9,0.336,0.5,4,2,0.0,4.0,False,False
+page_wrong_or_broken,Key of the zone against B (fifths),fifths_zone_B,Z,-1,21,9,0.291,0.5,4,2,0.0,1.0,False,False
+page_wrong_or_broken,Gate: drop-out (s),gate_dip_s,Z,-1,21,9,0.4947,0.375,4,2,0.2222,0.3,False,False
+page_wrong_or_broken,Gate: entry jump (|dB|),gate_entry_jump_db,Z,-1,21,9,0.8862,0.75,4,2,0.7778,1.4,False,False
+page_wrong_or_broken,Gate: exit jump (|dB|),gate_exit_jump_db,Z,-1,21,9,0.3862,0.25,4,2,0.0,5.79,False,False
+page_wrong_or_broken,"Gate: voice in the zone (peak, dB)",gate_voice_peak_db,Z,-1,21,9,0.8466,0.5,4,2,0.6667,-28.6,False,False
+page_wrong_or_broken,Gate: voice in the zone (s),gate_voice_s,Z,-1,21,9,0.8333,0.5,4,2,0.6667,0.0,False,False
+page_wrong_or_broken,Full-system gates: number of refusals,gates_failures,Z,-1,21,9,0.8624,0.625,4,2,0.7778,1.0,False,False
+page_wrong_or_broken,Full-system gates: passes all three,gates_pass,Z,1,21,9,0.6587,0.5,4,2,0.0,0.0,False,False
+page_wrong_or_broken,6b Harmonicity,harmonicity_E,E,1,21,9,0.545,0.0,4,2,0.2222,0.3465,False,False
+page_wrong_or_broken,6b Harmonicity,harmonicity_W8,W8,1,21,9,0.6772,0.25,4,2,0.5556,0.3837,False,False
+page_wrong_or_broken,6b Harmonicity,harmonicity_WA,WA,1,21,9,0.4762,0.0,4,2,0.2222,0.3542,False,False
+page_wrong_or_broken,6b Harmonicity,harmonicity_Z,Z,1,21,9,0.4974,0.0,4,2,0.2222,0.3202,False,False
+page_wrong_or_broken,1b KAD CLAP,kad_clap_E,E,-1,21,9,0.1481,0.25,4,2,0.0,460.1625,False,False
+page_wrong_or_broken,1b KAD CLAP,kad_clap_W8,W8,-1,21,9,0.619,0.25,4,2,0.2222,750.54,False,False
+page_wrong_or_broken,1b KAD CLAP,kad_clap_Z,Z,-1,21,9,0.0952,0.25,4,2,0.0,567.9582,False,False
+page_wrong_or_broken,1d KAD MERT,kad_mert_E,E,-1,21,9,0.2804,0.0,4,2,0.0,32.7865,False,False
+page_wrong_or_broken,1d KAD MERT,kad_mert_W8,W8,-1,21,9,0.4974,0.5,4,2,0.1111,55.9037,False,False
+page_wrong_or_broken,1d KAD MERT,kad_mert_Z,Z,-1,21,9,0.3333,0.25,4,2,0.0,47.6569,False,False
+page_wrong_or_broken,8c Level jump,level_jump_E,E,-1,21,9,0.5952,0.625,4,2,0.1111,14.2951,False,False
+page_wrong_or_broken,8c Level jump,level_jump_W8,W8,-1,21,9,0.4524,0.625,4,2,0.0,12.2969,False,False
+page_wrong_or_broken,8c Level jump,level_jump_Z,Z,-1,21,9,0.6878,0.75,4,2,0.1111,14.2951,False,False
+page_wrong_or_broken,3b MuQ-Eval,muqeval_MI_E,E,1,21,9,0.7778,0.5,4,2,0.3333,4.0363,False,False
+page_wrong_or_broken,3b MuQ-Eval,muqeval_MI_W8,W8,1,21,9,0.5979,0.75,4,2,0.4444,3.8518,False,False
+page_wrong_or_broken,3b MuQ-Eval,muqeval_MI_Z,Z,1,21,9,0.6878,0.5,4,2,0.2222,3.8761,False,False
+page_wrong_or_broken,7a Phase error at the arrival,phase_at_arrival,arrival,-1,21,9,0.7116,0.375,4,2,0.4444,0.2234,False,False
+page_wrong_or_broken,6a Roughness,roughness_E,E,-1,21,9,0.582,1.0,4,2,0.2222,0.4965,False,False
+page_wrong_or_broken,6a Roughness,roughness_W8,W8,-1,21,9,0.5714,0.75,4,2,0.2222,0.4967,False,False
+page_wrong_or_broken,6a Roughness,roughness_WA,WA,-1,21,9,0.4233,0.75,4,2,0.1111,0.4985,False,False
+page_wrong_or_broken,6a Roughness,roughness_Z,Z,-1,21,9,0.619,1.0,4,2,0.1111,0.4973,False,False
+page_wrong_or_broken,3a SongEval clarity,se_clarity_E,E,1,21,9,0.4392,0.5,4,2,0.2222,3.2724,False,False
+page_wrong_or_broken,3a SongEval clarity,se_clarity_W8,W8,1,21,9,0.6243,0.5,4,2,0.3333,2.7231,False,False
+page_wrong_or_broken,3a SongEval clarity,se_clarity_Z,Z,1,21,9,0.3386,0.5,4,2,0.1111,2.5117,False,False
+page_wrong_or_broken,3a SongEval coherence,se_coherence_E,E,1,21,9,0.4656,0.5,4,2,0.1111,3.5809,False,False
+page_wrong_or_broken,3a SongEval coherence,se_coherence_W8,W8,1,21,9,0.6931,0.5,4,2,0.3333,2.866,False,False
+page_wrong_or_broken,3a SongEval coherence,se_coherence_Z,Z,1,21,9,0.4444,0.25,4,2,0.0,2.7834,False,False
+page_wrong_or_broken,3a SongEval memorability,se_memorability_E,E,1,21,9,0.381,0.5,4,2,0.1111,3.3883,False,False
+page_wrong_or_broken,3a SongEval memorability,se_memorability_W8,W8,1,21,9,0.6561,0.5,4,2,0.4444,2.9218,False,False
+page_wrong_or_broken,3a SongEval memorability,se_memorability_Z,Z,1,21,9,0.455,0.5,4,2,0.2222,2.7131,False,False
+page_wrong_or_broken,3a SongEval musicality,se_musicality_E,E,1,21,9,0.455,0.5,4,2,0.0,3.2058,False,False
+page_wrong_or_broken,3a SongEval musicality,se_musicality_W8,W8,1,21,9,0.6138,0.5,4,2,0.2222,2.7306,False,False
+page_wrong_or_broken,3a SongEval musicality,se_musicality_Z,Z,1,21,9,0.3598,0.5,4,2,0.1111,2.6832,False,False
+page_wrong_or_broken,3a SongEval naturalness,se_naturalness_E,E,1,21,9,0.455,0.5,4,2,0.2222,3.3296,False,False
+page_wrong_or_broken,3a SongEval naturalness,se_naturalness_W8,W8,1,21,9,0.6614,0.75,4,2,0.4444,2.7735,False,False
+page_wrong_or_broken,3a SongEval naturalness,se_naturalness_Z,Z,1,21,9,0.381,0.75,4,2,0.2222,2.6448,False,False
+page_wrong_or_broken,7b Tempo stability (CV),tempo_cv_E,E,-1,21,9,0.7249,1.0,4,2,0.3333,0.044,False,False
+page_wrong_or_broken,7b Tempo stability (CV),tempo_cv_W8,W8,-1,21,9,0.7407,1.0,4,2,0.5556,0.0448,False,False
+page_wrong_or_broken,7b Tempo stability (CV),tempo_cv_Z,Z,-1,21,9,0.7619,0.75,4,2,0.4444,0.0402,False,False
+page_wrong_or_broken,Tempo of the zone against A (gap),tempo_gap_zone_A,Z,-1,21,9,0.7354,0.0,4,2,0.5556,0.0325,False,False
+page_wrong_or_broken,Tempo of the zone against B (gap),tempo_gap_zone_B,Z,-1,21,9,0.7725,0.75,4,2,0.2222,0.0414,False,False
+page_wrong_or_broken,8b Timbre slope,timbre_slope_E,E,-1,21,9,0.6296,0.25,4,2,0.4444,52.3537,False,False
+page_wrong_or_broken,8b Timbre slope,timbre_slope_W8,W8,-1,21,9,0.582,0.5,4,2,0.1111,49.8563,False,False
+page_wrong_or_broken,8b Timbre slope,timbre_slope_Z,Z,-1,21,9,0.5344,0.25,4,2,0.1111,50.66,False,False
+page_wrong_or_broken,4 TuneJury,tunejury_E,E,1,21,9,0.709,1.0,4,2,0.3333,1.028,False,False
+page_wrong_or_broken,4 TuneJury,tunejury_W8,W8,1,21,9,0.5608,0.75,4,2,0.1111,-0.145,False,False
+page_wrong_or_broken,4 TuneJury,tunejury_Z,Z,1,21,9,0.6138,0.75,4,2,0.2222,0.8702,False,False

@@ -1,0 +1,16 @@
+{
+ "pairs": {
+  "song05-song08": {"A": "song05", "B": "song08", "exit_s": 251.984, "arrival_s": 21.151, "zone_s": 28.67,
+   "renders": {"S": {"file": "work/blind_test/renders/song05-song08_S.mp3", "zone_start_s": 14.0, "note": "full system, seed 771813"},
+               "G": {"file": "work/pairs/song05-song08/03_pretrained/g930111.wav", "zone_start_s": 16.0, "seed": 930111},
+               "P": {"file": "work/pairs/song05-song08/05_pair_model/g930211.wav", "zone_start_s": 16.0, "seed": 930211}}},
+  "song03-song02": {"A": "song03", "B": "song02", "exit_s": 115.113, "arrival_s": 7.213, "zone_s": 39.82,
+   "renders": {"S": {"file": "work/blind_test/renders/song03-song02_S.mp3", "zone_start_s": 14.0, "note": "full system, exit 115 s"},
+               "G": {"file": "work/pairs/song03-song02/03_pretrained/g930121.wav", "zone_start_s": 16.0, "seed": 930121},
+               "P": {"file": "work/pairs/song03-song02/05_pair_model/g930221.wav", "zone_start_s": 16.0, "seed": 930221}}},
+  "song17-song20": {"A": "song17", "B": "song20", "exit_s": 164.92, "arrival_s": 148.071, "zone_s": 40.98,
+   "renders": {"S": {"file": "work/blind_test/renders/song17-song20_S.mp3", "zone_start_s": 14.0, "note": "full system, seed 770021"},
+               "G": {"file": "work/pairs/song17-song20/03_pretrained/g930131.wav", "zone_start_s": 16.0, "seed": 930131},
+               "P": {"file": "work/pairs/song17-song20/05_pair_model/g930234.wav", "zone_start_s": 16.0, "seed": 930234}}}
+ }
+}

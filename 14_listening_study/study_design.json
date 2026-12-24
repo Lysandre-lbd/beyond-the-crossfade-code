@@ -1,0 +1,20 @@
+{
+  "groups": {
+    "1": {"A": "song05", "B": "song08", "systems": ["X", "Xplus", "G", "S", "F2"], "recipe": "S"},
+    "2": {"A": "song03", "B": "song02", "systems": ["X", "Xplus", "G", "F1", "F2"], "recipe": "F1"},
+    "3": {"A": "song18", "B": "song22", "systems": ["X", "Xplus", "G", "S", "F1", "F2"], "recipe": "F1"},
+    "4": {"A": "song10", "B": "song27", "systems": ["X", "C", "Xplus", "G", "F6"], "recipe": "F6"},
+    "5": {"A": "song17", "B": "song19", "systems": ["X", "C", "Xplus", "G", "F6"], "recipe": "F6"},
+    "6": {"A": "song20", "B": "song11", "systems": ["X", "C", "Xplus", "G", "F6"], "recipe": "F6"}
+  },
+  "families": {
+    "C": ["reference", "hard cut"],
+    "X": ["reference", "8 s crossfade"],
+    "Xplus": ["reference", "fade aligned on beats and phrases"],
+    "G": ["reference", "Stable Audio alone"],
+    "S": ["before", "system of 2 December (full system with the pair model)"],
+    "F1": ["after", "full system with the pair model, cut points from the guide"],
+    "F2": ["before", "pair model alone"],
+    "F6": ["after", "full system without a pair model"]
+  }
+}
